@@ -406,6 +406,38 @@
       "istruzioniUtente": null,
       "pillarId": "playlist",
       "dataProgrammata": "2026-12-07"
+    },
+    {
+      "id": "d3540160-df66-4b30-b46d-f182878a7d84",
+      "createdAt": "2026-11-28T18:36:36.879Z",
+      "formato": "post",
+      "media": {
+        "source": "telegram",
+        "mediaId": "88adacd8-fe19-4a32-b875-dbbb78724391",
+        "filename": "telegram-1795890954437.jpg",
+        "mimeType": "image/jpeg",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/dfbcd7df-3e89-4526-b2da-56ab7c0c490e.jpg"
+      },
+      "caption": "Una pausa tra un mix e l'altro, con una delle ospiti più speciali della serata. Si lavora anche così, sorridendo.\n\nSeguimi per altri momenti così: ne pubblico spesso.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#weddingday",
+        "#matrimonioitaliano",
+        "#weddingparty",
+        "#matrimonio2027",
+        "#weddingitaly",
+        "#discjockey",
+        "#djperfeste",
+        "#weddingmusic",
+        "#djwedding",
+        "#alessandria",
+        "#serravallescrivia",
+        "#lombardia"
+      ],
+      "orarioProgrammato": "12:30",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "playlist",
+      "dataProgrammata": "2026-12-08"
     }
   ]
 }
