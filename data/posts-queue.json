@@ -378,13 +378,19 @@
     {
       "id": "53e4eb7b-f760-4dd6-b35b-c6df4ad8f5b0",
       "createdAt": "2026-11-28T18:35:42.075Z",
-      "formato": "post",
+      "formato": "reel",
       "media": {
         "source": "telegram",
         "mediaId": "b5e0b844-3301-445b-a4b8-2fa85546bb29",
-        "filename": "telegram-1795890910523.jpg",
-        "mimeType": "image/jpeg",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/1fd4da43-7134-4147-a821-215fc68a9229.jpg"
+        "filename": "reel-telegram-1795890910523.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/819892f2-b784-4151-a60b-e526925ae8cf.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/1fd4da43-7134-4147-a821-215fc68a9229.jpg",
+          "mimeType": "image/jpeg",
+          "filename": "telegram-1795890910523.jpg"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Nebbia, luci calde alle finestre e questo castello che sembra uscito da un film. Serata speciale, atmosfera perfetta.\n\nTienilo a portata di mano per quando dovrai pensare alla musica del matrimonio.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
