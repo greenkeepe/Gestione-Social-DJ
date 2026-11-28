@@ -34,10 +34,12 @@
         "#serravallescrivia"
       ],
       "orarioProgrammato": "21:15",
-      "status": "pronto",
+      "status": "pubblicato",
       "istruzioniUtente": null,
       "pillarId": "dietro-le-quinte",
-      "dataProgrammata": "2026-11-28"
+      "dataProgrammata": "2026-11-28",
+      "ultimoErrore": null,
+      "tentativiFalliti": 0
     },
     {
       "id": "45cffd2e-e9c9-434f-94ce-d8282183ef2f",
