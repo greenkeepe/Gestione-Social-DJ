@@ -460,6 +460,16 @@
       "usatoIl": "2026-11-28T07:45:30.783Z",
       "source": "telegram",
       "istruzioniUtente": null
+    },
+    {
+      "id": "b5e0b844-3301-445b-a4b8-2fa85546bb29",
+      "url": "https://gestione-social-dj.vercel.app/api/r2-file/1fd4da43-7134-4147-a821-215fc68a9229.jpg",
+      "filename": "telegram-1795890910523.jpg",
+      "mimeType": "image/jpeg",
+      "uploadedAt": "2026-11-28T18:35:10.661Z",
+      "usatoIl": null,
+      "source": "telegram",
+      "istruzioniUtente": null
     }
   ]
 }
