@@ -34,10 +34,12 @@
         "#matrimonioinpiemonte"
       ],
       "orarioProgrammato": "21:15",
-      "status": "pronto",
+      "status": "pubblicato",
       "istruzioniUtente": null,
       "pillarId": "dietro-le-quinte",
-      "dataProgrammata": "2026-11-29"
+      "dataProgrammata": "2026-11-29",
+      "ultimoErrore": null,
+      "tentativiFalliti": 0
     },
     {
       "id": "380ea2dc-babb-4abb-8f91-e0e85f3b76e7",

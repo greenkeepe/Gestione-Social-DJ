@@ -2,6 +2,30 @@
   "_istruzioni": "Storico di tutto ciò che è stato pubblicato realmente, con id post Meta, orario, e metriche raccolte successivamente dall'Analytics Agent.",
   "log": [
     {
+      "queueId": "45cffd2e-e9c9-434f-94ce-d8282183ef2f",
+      "timestamp": "2026-11-29T20:17:31.534Z",
+      "instagramId": "18102341903098069",
+      "facebookId": "1607299308094001",
+      "instagramStoryId": "18132562603701383",
+      "formato": "reel",
+      "pillarId": "dietro-le-quinte",
+      "hashtags": [
+        "#sposi2027",
+        "#weddingparty",
+        "#weddingdj",
+        "#matrimonio2027",
+        "#matrimonioitaliano",
+        "#musicapermatrimoni",
+        "#discjockey",
+        "#djwedding",
+        "#djprofessionista",
+        "#liguria",
+        "#serravallescrivia",
+        "#matrimonioinpiemonte"
+      ],
+      "punteggio": null
+    },
+    {
       "queueId": "8b5c5d36-3228-4301-9135-607ff8a1b111",
       "timestamp": "2026-11-29T00:02:43.668Z",
       "instagramId": "18233735368332328",
