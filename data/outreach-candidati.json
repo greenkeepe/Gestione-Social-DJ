@@ -6,16 +6,16 @@
       "trovati": 61
     },
     "citta:alessandria:20": {
-      "cercataIl": "2026-11-28T07:06:29.495Z",
+      "cercataIl": "2026-11-29T07:05:41.346Z",
       "trovati": 54
     },
     "provincia:AL": {
-      "cercataIl": "2026-11-28T07:07:19.226Z",
+      "cercataIl": "2026-11-29T07:06:17.501Z",
       "trovati": 105
     },
     "provincia:AT": {
-      "cercataIl": "2026-11-28T07:07:57.335Z",
-      "trovati": 230
+      "cercataIl": "2026-11-29T07:07:31.257Z",
+      "trovati": 231
     }
   },
   "candidati": [
@@ -3348,15 +3348,25 @@
       "indirizzo": null,
       "nomeDaEventi": false,
       "zona": "provincia:AT"
+    },
+    {
+      "osmId": "way/1107766165",
+      "nome": "Pizzeria Pinseria Friggitoria - Associazione dilettantistica bocciofila Piovatese",
+      "categoria": "restaurant",
+      "sitoWeb": "https://facebook.com/bocciofilapiova",
+      "emailOsm": null,
+      "indirizzo": "Via San Martino",
+      "nomeDaEventi": false,
+      "zona": "provincia:AT"
     }
   ],
   "esaminati": {
     "way/209094577": {
-      "il": "2026-09-29T07:13:44.440Z",
+      "il": "2026-11-29T07:07:41.951Z",
       "motivo": "nessuna email pubblica"
     },
     "way/810031268": {
-      "il": "2026-09-29T07:13:48.571Z",
+      "il": "2026-11-29T07:07:32.480Z",
       "motivo": "nessuna email pubblica"
     },
     "node/11082878701": {
@@ -4006,6 +4016,10 @@
     "way/580097953": {
       "il": "2026-11-20T07:11:15.319Z",
       "motivo": "il sito non parla di eventi"
+    },
+    "way/1107766165": {
+      "il": "2026-11-29T07:07:44.521Z",
+      "motivo": "nessuna email pubblica"
     }
   }
 }

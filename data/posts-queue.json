@@ -374,6 +374,38 @@
       "istruzioniUtente": null,
       "pillarId": "playlist",
       "dataProgrammata": "2026-12-08"
+    },
+    {
+      "id": "b79aa00a-d8dd-43a3-b92b-a9e5c2031994",
+      "createdAt": "2026-11-29T07:04:51.703Z",
+      "formato": "sito",
+      "media": {
+        "source": "sito-web",
+        "mediaId": null,
+        "filename": "sito-Recensioni.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/9e2e65fe-a16a-4ec9-82ca-11ed6046b369.png"
+      },
+      "caption": "5.0 su 5, parole vere di chi c'era. Sul sito trovi tutte le recensioni, vale la pena leggerle.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#matrimonio2027",
+        "#sposi2027",
+        "#weddingdj",
+        "#weddingday",
+        "#djmatrimonio",
+        "#djperfeste",
+        "#animazionematrimonio",
+        "#djwedding",
+        "#weddingmusic",
+        "#matrimonioinpiemonte",
+        "#liguria",
+        "#serravallescrivia"
+      ],
+      "orarioProgrammato": "21:15",
+      "dataProgrammata": "2026-11-29",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "sito-web"
     }
   ]
 }
