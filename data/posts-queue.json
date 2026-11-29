@@ -382,9 +382,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-Recensioni.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/9e2e65fe-a16a-4ec9-82ca-11ed6046b369.png"
+        "filename": "reel-sito-Recensioni.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/4ae9d300-fa7b-4f7d-8f68-b1da0be58fe8.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/9e2e65fe-a16a-4ec9-82ca-11ed6046b369.png",
+          "mimeType": "image/png",
+          "filename": "sito-Recensioni.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "5.0 su 5, parole vere di chi c'era. Sul sito trovi tutte le recensioni, vale la pena leggerle.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
