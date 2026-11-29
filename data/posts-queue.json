@@ -2,46 +2,6 @@
   "_istruzioni": "Coda dei post pronti da pubblicare. Il Publishing Agent consuma da qui (status: pronto -> pubblicato). Puoi anche aggiungere post manualmente con status 'pronto'.",
   "queue": [
     {
-      "id": "825ac837-40e1-446c-99f3-4a399181bbff",
-      "createdAt": "2026-11-10T16:04:08.631Z",
-      "formato": "reel",
-      "media": {
-        "source": "telegram",
-        "mediaId": "63cdf00c-3d33-4251-a1e1-4e251e12d415",
-        "filename": "reel-telegram-1794053544782.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/333945fe-76d7-40dd-8625-0aadd1eecbbc.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/639b2c58-ad9a-4262-9452-89bf04cccd18.jpg",
-          "mimeType": "image/jpeg",
-          "filename": "telegram-1794053544782.jpg"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Luci accese, gente in piedi a chiacchierare tra una canzone e l'altra. Qui nessuno si siede, neanche per un minuto.\n\nTienilo a portata di mano per quando dovrai pensare alla musica del matrimonio.\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#djmatrimonio",
-        "#weddingday",
-        "#weddingdj",
-        "#weddingitaly",
-        "#matrimonio2027",
-        "#musicapermatrimoni",
-        "#djeventi",
-        "#djperfeste",
-        "#weddingmusic",
-        "#lombardia",
-        "#alessandria",
-        "#serravallescrivia"
-      ],
-      "orarioProgrammato": "21:15",
-      "status": "pubblicato",
-      "istruzioniUtente": null,
-      "pillarId": "dietro-le-quinte",
-      "dataProgrammata": "2026-11-28",
-      "ultimoErrore": null,
-      "tentativiFalliti": 0
-    },
-    {
       "id": "45cffd2e-e9c9-434f-94ce-d8282183ef2f",
       "createdAt": "2026-11-10T16:04:08.631Z",
       "formato": "reel",
@@ -268,44 +228,6 @@
       "status": "pronto",
       "istruzioniUtente": null,
       "pillarId": "testimonianze"
-    },
-    {
-      "id": "8b5c5d36-3228-4301-9135-607ff8a1b111",
-      "createdAt": "2026-11-28T07:04:54.206Z",
-      "formato": "sito",
-      "media": {
-        "source": "sito-web",
-        "mediaId": null,
-        "filename": "reel-sito-DJ-a-Novi-Ligure.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/f12bac6f-341f-4cce-a990-a024bb8f682c.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/5dedb517-dcd1-41e7-b06a-b42fdffeae3c.png",
-          "mimeType": "image/png",
-          "filename": "sito-DJ-a-Novi-Ligure.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Novi Ligure è praticamente sotto casa: conosco location e colline del Gavi come le mie tasche. Tutti i dettagli sul sito.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#sposi2027",
-        "#weddingitaly",
-        "#weddingparty",
-        "#weddingday",
-        "#matrimonioitaliano",
-        "#djperfeste",
-        "#animazionematrimonio",
-        "#djeventi",
-        "#djprofessionista",
-        "#matrimonioinpiemonte",
-        "#alessandria",
-        "#weddingpiemonte"
-      ],
-      "orarioProgrammato": "21:15",
-      "dataProgrammata": "2026-11-28",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "sito-web"
     },
     {
       "id": "54c8698c-a216-47f8-8679-2fa55e8107d0",
