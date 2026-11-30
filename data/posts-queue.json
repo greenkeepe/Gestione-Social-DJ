@@ -2,46 +2,6 @@
   "_istruzioni": "Coda dei post pronti da pubblicare. Il Publishing Agent consuma da qui (status: pronto -> pubblicato). Puoi anche aggiungere post manualmente con status 'pronto'.",
   "queue": [
     {
-      "id": "45cffd2e-e9c9-434f-94ce-d8282183ef2f",
-      "createdAt": "2026-11-10T16:04:08.631Z",
-      "formato": "reel",
-      "media": {
-        "source": "telegram",
-        "mediaId": "dbe38e05-49da-48ff-b12d-723f2176bf51",
-        "filename": "reel-telegram-1794053547503.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/518a52d5-a311-485b-9a7e-44183a7a90b6.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/5851857d-64a2-406d-bec8-8ec8aba7c039.jpg",
-          "mimeType": "image/jpeg",
-          "filename": "telegram-1794053547503.jpg"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Luci accese, tavolo pronto, gente già seduta a cena. Da qui si vede tutta la serata.\n\nSalva questo post, ti torna utile quando organizzi la musica del tuo evento.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#sposi2027",
-        "#weddingparty",
-        "#weddingdj",
-        "#matrimonio2027",
-        "#matrimonioitaliano",
-        "#musicapermatrimoni",
-        "#discjockey",
-        "#djwedding",
-        "#djprofessionista",
-        "#liguria",
-        "#serravallescrivia",
-        "#matrimonioinpiemonte"
-      ],
-      "orarioProgrammato": "21:15",
-      "status": "pubblicato",
-      "istruzioniUtente": null,
-      "pillarId": "dietro-le-quinte",
-      "dataProgrammata": "2026-11-29",
-      "ultimoErrore": null,
-      "tentativiFalliti": 0
-    },
-    {
       "id": "380ea2dc-babb-4abb-8f91-e0e85f3b76e7",
       "createdAt": "2026-11-13T14:59:18.291Z",
       "formato": "reel",
@@ -376,44 +336,6 @@
       "istruzioniUtente": null,
       "pillarId": "playlist",
       "dataProgrammata": "2026-12-08"
-    },
-    {
-      "id": "b79aa00a-d8dd-43a3-b92b-a9e5c2031994",
-      "createdAt": "2026-11-29T07:04:51.703Z",
-      "formato": "sito",
-      "media": {
-        "source": "sito-web",
-        "mediaId": null,
-        "filename": "reel-sito-Recensioni.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/4ae9d300-fa7b-4f7d-8f68-b1da0be58fe8.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/9e2e65fe-a16a-4ec9-82ca-11ed6046b369.png",
-          "mimeType": "image/png",
-          "filename": "sito-Recensioni.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "5.0 su 5, parole vere di chi c'era. Sul sito trovi tutte le recensioni, vale la pena leggerle.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#matrimonio2027",
-        "#sposi2027",
-        "#weddingdj",
-        "#weddingday",
-        "#djmatrimonio",
-        "#djperfeste",
-        "#animazionematrimonio",
-        "#djwedding",
-        "#weddingmusic",
-        "#matrimonioinpiemonte",
-        "#liguria",
-        "#serravallescrivia"
-      ],
-      "orarioProgrammato": "21:15",
-      "dataProgrammata": "2026-11-29",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "sito-web"
     }
   ]
 }
