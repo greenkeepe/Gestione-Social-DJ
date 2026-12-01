@@ -2,6 +2,13 @@
   "_istruzioni": "Log delle esecuzioni giornaliere di ogni agente, mostrato nella dashboard sezione 'Agenti' per sapere chi ha fatto cosa e quando, ed eventuali errori.",
   "runs": [
     {
+      "agente": "Regista",
+      "identita": "Agente AI Reel Maker",
+      "status": "ok",
+      "riepilogo": "Reel da immagini con Regia: 1/1 contenuti trasformati in Reel (musica, transizioni, finale con contatti; didascalie e orari invariati).",
+      "timestamp": "2026-12-01T07:08:50.158Z"
+    },
+    {
       "agente": "Direttore",
       "identita": "Agente Master / Orchestratore",
       "status": "ok",
@@ -3493,13 +3500,6 @@
       "status": "ok",
       "riepilogo": "Inviate automaticamente 10 email: Villa Conte Riccardi, Agriturismo Cascina Vrona, Agriturismo Vigna Santa, Cascina Desderi, Tenuta Il Capitolo, Villa Fontana Relais Suites & Spa, Fattoria San Giuliano, Agriturismo Cascina Trapella, Palazzo Campia, Agriturismo La Regibussa.",
       "timestamp": "2026-11-12T09:17:54.542Z"
-    },
-    {
-      "agente": "Regista",
-      "identita": "Agente AI Reel Maker",
-      "status": "ok",
-      "riepilogo": "Reel da immagini con Regia: 1/1 contenuti trasformati in Reel (musica, transizioni, finale con contatti; didascalie e orari invariati).",
-      "timestamp": "2026-11-12T07:07:51.673Z"
     }
   ]
 }

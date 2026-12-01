@@ -306,9 +306,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-DJ-a-Acqui-Terme.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/29d725bb-b693-4266-8b27-eaaeb5f3a860.png"
+        "filename": "reel-sito-DJ-a-Acqui-Terme.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/8fd41e0b-b00e-4cb5-8583-9f231cbe0776.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/29d725bb-b693-4266-8b27-eaaeb5f3a860.png",
+          "mimeType": "image/png",
+          "filename": "sito-DJ-a-Acqui-Terme.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Acqui Terme e l'Alto Monferrato, che zona per un matrimonio. Trovi tutti i dettagli sul sito, link in bio.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
