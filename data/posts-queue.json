@@ -35,9 +35,11 @@
       ],
       "orarioProgrammato": "12:30",
       "dataProgrammata": "2026-12-01",
-      "status": "pronto",
+      "status": "pubblicato",
       "istruzioniUtente": null,
-      "pillarId": "testimonianze"
+      "pillarId": "testimonianze",
+      "ultimoErrore": null,
+      "tentativiFalliti": 0
     },
     {
       "id": "ad61c918-bc89-45a2-b86f-172546f5fe46",
