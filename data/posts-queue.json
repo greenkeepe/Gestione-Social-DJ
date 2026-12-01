@@ -298,6 +298,38 @@
       "istruzioniUtente": null,
       "pillarId": "playlist",
       "dataProgrammata": "2026-12-08"
+    },
+    {
+      "id": "d62c56e7-c95d-4f33-829b-c310b951a1c1",
+      "createdAt": "2026-12-01T07:05:30.340Z",
+      "formato": "sito",
+      "media": {
+        "source": "sito-web",
+        "mediaId": null,
+        "filename": "sito-DJ-a-Acqui-Terme.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/29d725bb-b693-4266-8b27-eaaeb5f3a860.png"
+      },
+      "caption": "Acqui Terme e l'Alto Monferrato, che zona per un matrimonio. Trovi tutti i dettagli sul sito, link in bio.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#weddingday",
+        "#matrimonio2027",
+        "#weddingparty",
+        "#weddingdj",
+        "#matrimonioitaliano",
+        "#musicapermatrimoni",
+        "#weddingmusic",
+        "#djeventi",
+        "#animazionematrimonio",
+        "#matrimonioinpiemonte",
+        "#serravallescrivia",
+        "#liguria"
+      ],
+      "orarioProgrammato": "18:30",
+      "dataProgrammata": "2026-12-01",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "sito-web"
     }
   ]
 }
