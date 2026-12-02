@@ -268,9 +268,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-Contatti.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/02bea365-df23-4b5e-8a30-815985fb97cb.png"
+        "filename": "reel-sito-Contatti.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/85ea6356-1c73-4deb-9022-5932e6d992b2.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/02bea365-df23-4b5e-8a30-815985fb97cb.png",
+          "mimeType": "image/png",
+          "filename": "sito-Contatti.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Raccontami data, location e tipo di evento: bastano 5 info per avere subito la disponibilità.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
