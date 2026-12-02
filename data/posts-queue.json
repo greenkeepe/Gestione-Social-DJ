@@ -2,46 +2,6 @@
   "_istruzioni": "Coda dei post pronti da pubblicare. Il Publishing Agent consuma da qui (status: pronto -> pubblicato). Puoi anche aggiungere post manualmente con status 'pronto'.",
   "queue": [
     {
-      "id": "0335e1ee-91ca-439c-ab46-11b9d8ca8f15",
-      "createdAt": "2026-11-14T13:51:58.600Z",
-      "formato": "reel",
-      "media": {
-        "source": "testimonianza",
-        "mediaId": null,
-        "filename": "reel-testimonianza-Carolina-M.-05-09-2022.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/9e305c3c-a347-4aac-b519-258dce251394.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/4f1046dc-574c-4305-8efe-d7c9fbac66ad.png",
-          "mimeType": "image/png",
-          "filename": "testimonianza-Carolina-M.-05-09-2022.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Non lo dico io, lo dicono gli sposi.\n\n\"Andrea è stato di una professionalità e simpatia unica. Puntuale e discreto, ha esaudito le mie molte richieste per tutta la giornata, per poi durante la festa metterci del suo con canzoni perfette per il mood della serata.\"\n— Carolina M., Matrimonio\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#weddingitaly",
-        "#matrimonioitaliano",
-        "#weddingdj",
-        "#djmatrimonio",
-        "#weddingday",
-        "#weddingmusic",
-        "#djperfeste",
-        "#djeventi",
-        "#djwedding",
-        "#weddingpiemonte",
-        "#liguria",
-        "#matrimonioinpiemonte"
-      ],
-      "orarioProgrammato": "12:30",
-      "dataProgrammata": "2026-12-01",
-      "status": "pubblicato",
-      "istruzioniUtente": null,
-      "pillarId": "testimonianze",
-      "ultimoErrore": null,
-      "tentativiFalliti": 0
-    },
-    {
       "id": "ad61c918-bc89-45a2-b86f-172546f5fe46",
       "createdAt": "2026-11-16T16:36:17.425Z",
       "formato": "reel",
@@ -300,44 +260,6 @@
       "istruzioniUtente": null,
       "pillarId": "playlist",
       "dataProgrammata": "2026-12-08"
-    },
-    {
-      "id": "d62c56e7-c95d-4f33-829b-c310b951a1c1",
-      "createdAt": "2026-12-01T07:05:30.340Z",
-      "formato": "sito",
-      "media": {
-        "source": "sito-web",
-        "mediaId": null,
-        "filename": "reel-sito-DJ-a-Acqui-Terme.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/8fd41e0b-b00e-4cb5-8583-9f231cbe0776.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/29d725bb-b693-4266-8b27-eaaeb5f3a860.png",
-          "mimeType": "image/png",
-          "filename": "sito-DJ-a-Acqui-Terme.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Acqui Terme e l'Alto Monferrato, che zona per un matrimonio. Trovi tutti i dettagli sul sito, link in bio.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#weddingday",
-        "#matrimonio2027",
-        "#weddingparty",
-        "#weddingdj",
-        "#matrimonioitaliano",
-        "#musicapermatrimoni",
-        "#weddingmusic",
-        "#djeventi",
-        "#animazionematrimonio",
-        "#matrimonioinpiemonte",
-        "#serravallescrivia",
-        "#liguria"
-      ],
-      "orarioProgrammato": "18:30",
-      "dataProgrammata": "2026-12-01",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "sito-web"
     }
   ]
 }
