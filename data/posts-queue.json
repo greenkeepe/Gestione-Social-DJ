@@ -224,44 +224,6 @@
       "dataProgrammata": "2026-12-08"
     },
     {
-      "id": "5e3b4b63-228e-4e0a-b8d3-d350c3404225",
-      "createdAt": "2026-12-02T03:46:34.513Z",
-      "formato": "sito",
-      "media": {
-        "source": "sito-web",
-        "mediaId": null,
-        "filename": "reel-sito-Contatti.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/85ea6356-1c73-4deb-9022-5932e6d992b2.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/02bea365-df23-4b5e-8a30-815985fb97cb.png",
-          "mimeType": "image/png",
-          "filename": "sito-Contatti.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Raccontami data, location e tipo di evento: bastano 5 info per avere subito la disponibilità.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#sposi2027",
-        "#matrimonioitaliano",
-        "#weddingdj",
-        "#weddingparty",
-        "#weddingday",
-        "#djprofessionista",
-        "#discjockey",
-        "#animazionematrimonio",
-        "#djeventi",
-        "#lombardia",
-        "#liguria",
-        "#alessandria"
-      ],
-      "orarioProgrammato": "12:30",
-      "dataProgrammata": "2026-12-02",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "sito-web"
-    },
-    {
       "id": "8aa078dc-6d01-4fda-9645-413583fc60b6",
       "createdAt": "2026-12-03T07:04:51.708Z",
       "formato": "sito",
