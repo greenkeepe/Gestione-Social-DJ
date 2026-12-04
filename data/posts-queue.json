@@ -336,6 +336,38 @@
       "status": "pronto",
       "istruzioniUtente": null,
       "pillarId": "sito-web"
+    },
+    {
+      "id": "259faa67-56ba-4dc4-805c-d63e92e78d40",
+      "createdAt": "2026-12-04T15:30:02.325Z",
+      "formato": "post",
+      "media": {
+        "source": "testimonianza",
+        "mediaId": null,
+        "filename": "testimonianza-Miriam-B.-21-09-2023.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/93a3b3b2-42bd-440b-b342-582b41657e34.png"
+      },
+      "caption": "Recensioni così sono il motivo per cui faccio questo lavoro.\n\n\"Ci ha fatto tutti ballare e divertire senza sosta, come Baccanti nel bosco!\"\n— Miriam B., Festa privata\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#matrimonio2027",
+        "#weddingitaly",
+        "#weddingdj",
+        "#weddingday",
+        "#sposi2027",
+        "#discjockey",
+        "#djperfeste",
+        "#djeventi",
+        "#weddingmusic",
+        "#serravallescrivia",
+        "#alessandria",
+        "#weddingpiemonte"
+      ],
+      "orarioProgrammato": "18:30",
+      "dataProgrammata": "2026-12-10",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "testimonianze"
     }
   ]
 }
