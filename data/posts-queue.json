@@ -340,13 +340,19 @@
     {
       "id": "259faa67-56ba-4dc4-805c-d63e92e78d40",
       "createdAt": "2026-12-04T15:30:02.325Z",
-      "formato": "post",
+      "formato": "reel",
       "media": {
         "source": "testimonianza",
         "mediaId": null,
-        "filename": "testimonianza-Miriam-B.-21-09-2023.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/93a3b3b2-42bd-440b-b342-582b41657e34.png"
+        "filename": "reel-testimonianza-Miriam-B.-21-09-2023.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/295cf80c-2ac1-479c-b787-f813edf8cb86.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/93a3b3b2-42bd-440b-b342-582b41657e34.png",
+          "mimeType": "image/png",
+          "filename": "testimonianza-Miriam-B.-21-09-2023.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Recensioni così sono il motivo per cui faccio questo lavoro.\n\n\"Ci ha fatto tutti ballare e divertire senza sosta, come Baccanti nel bosco!\"\n— Miriam B., Festa privata\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
