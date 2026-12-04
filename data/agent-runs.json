@@ -2,6 +2,13 @@
   "_istruzioni": "Log delle esecuzioni giornaliere di ogni agente, mostrato nella dashboard sezione 'Agenti' per sapere chi ha fatto cosa e quando, ed eventuali errori.",
   "runs": [
     {
+      "agente": "Regista",
+      "identita": "Agente AI Reel Maker",
+      "status": "ok",
+      "riepilogo": "Reel da immagini con Regia: 2/2 contenuti trasformati in Reel (musica, transizioni, finale con contatti; didascalie e orari invariati).",
+      "timestamp": "2026-12-04T07:09:42.862Z"
+    },
+    {
       "agente": "Direttore",
       "identita": "Agente Master / Orchestratore",
       "status": "ok",
@@ -3493,13 +3500,6 @@
       "status": "nessuna-azione",
       "riepilogo": "Nessun video grezzo in coda per l'AI Reel Maker.",
       "timestamp": "2026-11-14T13:15:34.659Z"
-    },
-    {
-      "agente": "Postino",
-      "identita": "Agente Invio Automatico Locali",
-      "status": "ok",
-      "riepilogo": "Inviate automaticamente 10 email: Bistrot L'Arangiuma, La Rocca di Camagna, Cava dei Vini, Lilelo, Locanda delle Antiche Sere, Hotel Londra, Ristorante Civico15 Enoteca Gastronomica, La Mondianese - Azienda Agricola, Mariuccia, Casa Profumi Di Barbera.",
-      "timestamp": "2026-11-14T09:17:58.398Z"
     }
   ]
 }

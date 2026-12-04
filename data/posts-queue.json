@@ -302,13 +302,19 @@
     {
       "id": "038f0680-2a01-45b0-bc95-c714ee543daa",
       "createdAt": "2026-12-04T07:04:50.266Z",
-      "formato": "post",
+      "formato": "reel",
       "media": {
         "source": "testimonianza",
         "mediaId": null,
-        "filename": "testimonianza-Martina-M.-26-06-2023.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/fd3bb5a6-d875-49d5-ae27-9665f2301431.png"
+        "filename": "reel-testimonianza-Martina-M.-26-06-2023.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/d63e578d-914b-47f9-aef1-ed015733f607.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/fd3bb5a6-d875-49d5-ae27-9665f2301431.png",
+          "mimeType": "image/png",
+          "filename": "testimonianza-Martina-M.-26-06-2023.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Niente vale più le parole di chi ha vissuto la serata con noi.\n\n\"Il DJ al nostro matrimonio è stato semplicemente eccezionale! Ha saputo creare l'atmosfera perfetta, con una selezione musicale che ha fatto ballare tutti i nostri ospiti. La sua professionalità e la sua capacità di coinvolgere il pubblico hanno reso la serata indimenticabile.\"\n— Martina M., Matrimonio\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
@@ -338,9 +344,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-Eventi.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/e3d04936-de39-460d-a999-62bfd130d47d.png"
+        "filename": "reel-sito-Eventi.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/3d6563e1-8836-4009-b166-813398c50a88.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/e3d04936-de39-460d-a999-62bfd130d47d.png",
+          "mimeType": "image/png",
+          "filename": "sito-Eventi.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Matrimoni, compleanni, feste private: ogni evento ha la sua musica giusta. Trovi tutto sul sito.\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
