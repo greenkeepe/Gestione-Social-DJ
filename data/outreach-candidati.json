@@ -2,15 +2,15 @@
   "_istruzioni": "Scorta dei locali trovati su OpenStreetMap dall'Agente Esploratore (agents/outreach-agent.ts), per zona di ricerca. Gestita dall'agente: non serve modificarla a mano.",
   "zone": {
     "citta:novi ligure:20": {
-      "cercataIl": "2026-12-03T07:06:00.556Z",
+      "cercataIl": "2026-12-05T07:05:55.177Z",
       "trovati": 62
     },
     "citta:alessandria:20": {
-      "cercataIl": "2026-12-04T07:05:56.887Z",
+      "cercataIl": "2026-12-05T07:06:35.995Z",
       "trovati": 55
     },
     "provincia:AL": {
-      "cercataIl": "2026-12-04T07:06:35.875Z",
+      "cercataIl": "2026-12-05T07:07:22.037Z",
       "trovati": 106
     },
     "provincia:AT": {
@@ -3420,19 +3420,19 @@
       "motivo": "nessuna email pubblica"
     },
     "way/570548093": {
-      "il": "2026-10-05T14:25:29.741Z",
+      "il": "2026-12-05T07:07:25.513Z",
       "motivo": "nessuna email pubblica"
     },
     "way/847192501": {
-      "il": "2026-10-05T14:25:34.772Z",
+      "il": "2026-12-05T07:07:24.800Z",
       "motivo": "nessuna email pubblica"
     },
     "node/10042920713": {
-      "il": "2026-10-05T14:25:36.934Z",
+      "il": "2026-12-05T07:07:28.350Z",
       "motivo": "email già contattata"
     },
     "node/13749427208": {
-      "il": "2026-10-05T14:25:39.714Z",
+      "il": "2026-12-05T07:07:38.110Z",
       "motivo": "nessuna email pubblica"
     },
     "way/317106183": {
