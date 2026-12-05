@@ -302,13 +302,19 @@
     {
       "id": "be640782-6819-454e-bf6f-b381e9950a83",
       "createdAt": "2026-12-05T07:04:40.030Z",
-      "formato": "post",
+      "formato": "reel",
       "media": {
         "source": "testimonianza",
         "mediaId": null,
-        "filename": "testimonianza-Raffaella-D.-13-11-2023.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/371f2db3-2729-4ddd-b274-811a8de453f3.png"
+        "filename": "reel-testimonianza-Raffaella-D.-13-11-2023.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/a4ad3379-9f41-4fcd-b107-3ec375d59ab1.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/371f2db3-2729-4ddd-b274-811a8de453f3.png",
+          "mimeType": "image/png",
+          "filename": "testimonianza-Raffaella-D.-13-11-2023.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Niente vale più le parole di chi ha vissuto la serata con noi.\n\n\"Andrea è stato fantastico, professionale, puntuale, affidabilissimo. Un grande professionista e una persona umanamente squisita. Ha esaudito tutti i miei (numerosissimi) desideri senza batter ciglio e ha reso la festa indimenticabile per tutti, dai senior di 70 anni ai piccoli di 5 anni!\"\n— Raffaella D., Festa 50 anni\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
@@ -338,9 +344,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-DJ-a-Acqui-Terme.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/002849c0-8290-4723-83af-305bbcb67229.png"
+        "filename": "reel-sito-DJ-a-Acqui-Terme.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/3702bb5b-b076-497d-bd6d-81dd65d29d17.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/002849c0-8290-4723-83af-305bbcb67229.png",
+          "mimeType": "image/png",
+          "filename": "sito-DJ-a-Acqui-Terme.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Acqui Terme e l'Alto Monferrato, colline e location da sogno per un matrimonio. Tutti i dettagli sul sito.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
