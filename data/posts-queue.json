@@ -378,13 +378,19 @@
     {
       "id": "2dbb9c47-8f47-401b-9d6d-f9fdb954b2dd",
       "createdAt": "2026-12-05T15:59:40.725Z",
-      "formato": "post",
+      "formato": "reel",
       "media": {
         "source": "testimonianza",
         "mediaId": null,
-        "filename": "testimonianza-Mina-A.-27-01-2023.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/55805025-c5e9-4b65-8c45-33795e5e4377.png"
+        "filename": "reel-testimonianza-Mina-A.-27-01-2023.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/0b8ddded-dd4d-4c37-84ef-6bd4fb28db61.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/55805025-c5e9-4b65-8c45-33795e5e4377.png",
+          "mimeType": "image/png",
+          "filename": "testimonianza-Mina-A.-27-01-2023.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Recensioni così sono il motivo per cui faccio questo lavoro.\n\n\"Ho partecipato ad altre feste di matrimonio ma come in questa, dove la maestria di Andrea con il suo stile e la sua musica, ha fatto ballare e divertire tutti i partecipanti, compresi quelli che solitamente rimangono attaccati alla sedia.\"\n— Mina A., Matrimonio\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
