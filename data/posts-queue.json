@@ -336,6 +336,38 @@
       "status": "pronto",
       "istruzioniUtente": null,
       "pillarId": "testimonianze"
+    },
+    {
+      "id": "08890797-f130-41b9-b189-68dac3150c38",
+      "createdAt": "2026-12-06T07:04:56.891Z",
+      "formato": "sito",
+      "media": {
+        "source": "sito-web",
+        "mediaId": null,
+        "filename": "sito-DJ-a-Genova.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/4d96e6de-0979-4728-a35b-2bdc6bf9ccfb.png"
+      },
+      "caption": "Genova e la Liguria sono il mio terreno di casa, tra ville sulle alture e location vista mare. Tutti i dettagli sul sito.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#matrimonioitaliano",
+        "#weddingparty",
+        "#weddingitaly",
+        "#weddingday",
+        "#djmatrimonio",
+        "#animazionematrimonio",
+        "#djperfeste",
+        "#weddingmusic",
+        "#djeventi",
+        "#weddingpiemonte",
+        "#matrimonioinpiemonte",
+        "#lombardia"
+      ],
+      "orarioProgrammato": "21:15",
+      "dataProgrammata": "2026-12-06",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "sito-web"
     }
   ]
 }
