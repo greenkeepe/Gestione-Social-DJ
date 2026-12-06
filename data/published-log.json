@@ -2,6 +2,30 @@
   "_istruzioni": "Storico di tutto ciò che è stato pubblicato realmente, con id post Meta, orario, e metriche raccolte successivamente dall'Analytics Agent.",
   "log": [
     {
+      "queueId": "59e4b081-3acd-460d-bb12-9bbb4489f61e",
+      "timestamp": "2026-12-06T02:07:16.810Z",
+      "instagramId": "17995185134861533",
+      "facebookId": "1080270301731842",
+      "instagramStoryId": "17938863201422281",
+      "formato": "sito",
+      "pillarId": "sito-web",
+      "hashtags": [
+        "#weddingday",
+        "#sposi2027",
+        "#djmatrimonio",
+        "#weddingparty",
+        "#weddingdj",
+        "#weddingmusic",
+        "#animazionematrimonio",
+        "#djprofessionista",
+        "#musicapermatrimoni",
+        "#matrimonioinpiemonte",
+        "#alessandria",
+        "#serravallescrivia"
+      ],
+      "punteggio": null
+    },
+    {
       "queueId": "a534d5bd-0d9f-4d1a-923c-78e2a7529c26",
       "timestamp": "2026-12-05T19:57:21.331Z",
       "instagramId": "18351539563254838",
