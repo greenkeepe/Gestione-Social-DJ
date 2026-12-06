@@ -344,9 +344,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-DJ-a-Genova.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/4d96e6de-0979-4728-a35b-2bdc6bf9ccfb.png"
+        "filename": "reel-sito-DJ-a-Genova.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/a14fb61e-595e-4cd7-b34e-cc6240b71378.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/4d96e6de-0979-4728-a35b-2bdc6bf9ccfb.png",
+          "mimeType": "image/png",
+          "filename": "sito-DJ-a-Genova.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Genova e la Liguria sono il mio terreno di casa, tra ville sulle alture e location vista mare. Tutti i dettagli sul sito.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
