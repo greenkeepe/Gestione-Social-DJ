@@ -230,44 +230,6 @@
       "pillarId": "testimonianze"
     },
     {
-      "id": "9a005bd8-9da6-4107-aea8-21448bb850be",
-      "createdAt": "2026-12-05T07:04:46.375Z",
-      "formato": "sito",
-      "media": {
-        "source": "sito-web",
-        "mediaId": null,
-        "filename": "reel-sito-DJ-a-Acqui-Terme.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/3702bb5b-b076-497d-bd6d-81dd65d29d17.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/002849c0-8290-4723-83af-305bbcb67229.png",
-          "mimeType": "image/png",
-          "filename": "sito-DJ-a-Acqui-Terme.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Acqui Terme e l'Alto Monferrato, colline e location da sogno per un matrimonio. Tutti i dettagli sul sito.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#weddingday",
-        "#weddingitaly",
-        "#matrimonioitaliano",
-        "#matrimonio2027",
-        "#weddingparty",
-        "#djeventi",
-        "#djperfeste",
-        "#weddingmusic",
-        "#djprofessionista",
-        "#serravallescrivia",
-        "#alessandria",
-        "#piemonte"
-      ],
-      "orarioProgrammato": "21:15",
-      "dataProgrammata": "2026-12-05",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "sito-web"
-    },
-    {
       "id": "2dbb9c47-8f47-401b-9d6d-f9fdb954b2dd",
       "createdAt": "2026-12-05T15:59:40.725Z",
       "formato": "reel",
