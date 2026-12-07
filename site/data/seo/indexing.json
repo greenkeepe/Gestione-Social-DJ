@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:40:34.621Z",
+  "generatedAt": "2026-12-07T16:45:50.563Z",
   "siteUrl": "https://www.fortedj.it/",
   "rows": [
     {
@@ -22,12 +22,10 @@
       "robotsTxtState": "ALLOWED",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-29T14:29:32Z",
+      "lastCrawlTime": "2026-12-03T16:46:19Z",
       "googleCanonical": "https://www.fortedj.it/en",
       "userCanonical": null,
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -37,7 +35,7 @@
       "robotsTxtState": "ALLOWED",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-10-31T21:41:05Z",
+      "lastCrawlTime": "2026-12-04T05:09:50Z",
       "googleCanonical": "https://www.fortedj.it/fr",
       "userCanonical": null,
       "sitemaps": [],
@@ -50,12 +48,10 @@
       "robotsTxtState": "ALLOWED",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-10-28T11:07:26Z",
+      "lastCrawlTime": "2026-12-03T17:36:08Z",
       "googleCanonical": "https://www.fortedj.it/de",
       "userCanonical": null,
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -78,7 +74,7 @@
       "robotsTxtState": "ALLOWED",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-09-22T06:55:04Z",
+      "lastCrawlTime": "2026-12-03T16:25:37Z",
       "googleCanonical": "https://www.fortedj.it/en/matrimoni",
       "userCanonical": "https://www.fortedj.it/en/matrimoni",
       "sitemaps": [
@@ -96,9 +92,7 @@
       "lastCrawlTime": "2026-09-22T10:22:38Z",
       "googleCanonical": "https://www.fortedj.it/fr/matrimoni",
       "userCanonical": "https://www.fortedj.it/fr/matrimoni",
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -111,9 +105,7 @@
       "lastCrawlTime": "2026-09-22T06:58:57Z",
       "googleCanonical": "https://www.fortedj.it/de/matrimoni",
       "userCanonical": "https://www.fortedj.it/de/matrimoni",
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -152,9 +144,7 @@
       "lastCrawlTime": "2026-09-22T06:51:21Z",
       "googleCanonical": "https://www.fortedj.it/fr/eventi",
       "userCanonical": "https://www.fortedj.it/fr/eventi",
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -167,7 +157,9 @@
       "lastCrawlTime": "2026-09-22T05:36:58Z",
       "googleCanonical": "https://www.fortedj.it/de/eventi",
       "userCanonical": "https://www.fortedj.it/de/eventi",
-      "sitemaps": [],
+      "sitemaps": [
+        "https://www.fortedj.it/sitemap.xml"
+      ],
       "error": null
     },
     {
@@ -180,9 +172,7 @@
       "lastCrawlTime": "2026-11-25T11:51:34Z",
       "googleCanonical": "https://www.fortedj.it/servizi",
       "userCanonical": "https://www.fortedj.it/servizi",
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -253,9 +243,7 @@
       "lastCrawlTime": "2026-10-02T23:39:06Z",
       "googleCanonical": "https://www.fortedj.it/en/gallery",
       "userCanonical": "https://www.fortedj.it/en/gallery",
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -268,9 +256,7 @@
       "lastCrawlTime": "2026-09-22T23:38:44Z",
       "googleCanonical": "https://www.fortedj.it/fr/gallery",
       "userCanonical": "https://www.fortedj.it/fr/gallery",
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -293,10 +279,12 @@
       "robotsTxtState": "ALLOWED",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-10-20T14:15:16Z",
+      "lastCrawlTime": "2026-12-04T10:40:53Z",
       "googleCanonical": "https://www.fortedj.it/recensioni",
       "userCanonical": "https://www.fortedj.it/recensioni",
-      "sitemaps": [],
+      "sitemaps": [
+        "https://www.fortedj.it/sitemap.xml"
+      ],
       "error": null
     },
     {
@@ -322,9 +310,7 @@
       "lastCrawlTime": "2026-09-22T06:46:55Z",
       "googleCanonical": "https://www.fortedj.it/fr/recensioni",
       "userCanonical": "https://www.fortedj.it/fr/recensioni",
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -334,27 +320,23 @@
       "robotsTxtState": "ALLOWED",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-09-22T05:50:35Z",
+      "lastCrawlTime": "2026-12-03T17:23:36Z",
       "googleCanonical": "https://www.fortedj.it/de/recensioni",
       "userCanonical": "https://www.fortedj.it/de/recensioni",
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
       "url": "https://www.fortedj.it/chi-sono",
-      "verdict": "NEUTRAL",
-      "coverageState": "Crawled - currently not indexed",
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
       "robotsTxtState": "ALLOWED",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-09-18T16:33:25Z",
+      "lastCrawlTime": "2026-12-05T10:02:02Z",
       "googleCanonical": "https://www.fortedj.it/chi-sono",
       "userCanonical": "https://www.fortedj.it/chi-sono",
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -364,7 +346,7 @@
       "robotsTxtState": "ALLOWED",
       "indexingState": "INDEXING_ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-09-22T09:17:12Z",
+      "lastCrawlTime": "2026-12-04T15:36:05Z",
       "googleCanonical": "https://www.fortedj.it/en/chi-sono",
       "userCanonical": "https://www.fortedj.it/en/chi-sono",
       "sitemaps": [
@@ -390,16 +372,14 @@
     {
       "url": "https://www.fortedj.it/de/chi-sono",
       "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed",
+      "coverageState": "URL is unknown to Google",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "lastCrawlTime": null,
       "googleCanonical": null,
       "userCanonical": null,
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -412,9 +392,7 @@
       "lastCrawlTime": "2026-10-25T05:43:42Z",
       "googleCanonical": "https://www.fortedj.it/faq",
       "userCanonical": "https://www.fortedj.it/faq",
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -427,9 +405,7 @@
       "lastCrawlTime": "2026-09-22T07:25:59Z",
       "googleCanonical": "https://www.fortedj.it/en/faq",
       "userCanonical": "https://www.fortedj.it/en/faq",
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -457,7 +433,9 @@
       "lastCrawlTime": "2026-09-22T05:50:42Z",
       "googleCanonical": "https://www.fortedj.it/de/faq",
       "userCanonical": "https://www.fortedj.it/de/faq",
-      "sitemaps": [],
+      "sitemaps": [
+        "https://www.fortedj.it/sitemap.xml"
+      ],
       "error": null
     },
     {
@@ -483,7 +461,9 @@
       "lastCrawlTime": "2026-09-22T07:32:14Z",
       "googleCanonical": "https://www.fortedj.it/en/contatti",
       "userCanonical": "https://www.fortedj.it/en/contatti",
-      "sitemaps": [],
+      "sitemaps": [
+        "https://www.fortedj.it/sitemap.xml"
+      ],
       "error": null
     },
     {
@@ -511,9 +491,7 @@
       "lastCrawlTime": "2026-09-22T06:50:49Z",
       "googleCanonical": "https://www.fortedj.it/de/contatti",
       "userCanonical": "https://www.fortedj.it/de/contatti",
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -526,9 +504,7 @@
       "lastCrawlTime": "2026-11-25T09:17:08Z",
       "googleCanonical": "https://www.fortedj.it/privacy",
       "userCanonical": "https://www.fortedj.it/privacy",
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -541,9 +517,7 @@
       "lastCrawlTime": "2026-09-22T06:48:15Z",
       "googleCanonical": "https://www.fortedj.it/en/privacy",
       "userCanonical": "https://www.fortedj.it/en/privacy",
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -556,7 +530,9 @@
       "lastCrawlTime": "2026-09-22T07:26:35Z",
       "googleCanonical": "https://www.fortedj.it/fr/privacy",
       "userCanonical": "https://www.fortedj.it/fr/privacy",
-      "sitemaps": [],
+      "sitemaps": [
+        "https://www.fortedj.it/sitemap.xml"
+      ],
       "error": null
     },
     {
@@ -584,9 +560,7 @@
       "lastCrawlTime": "2026-11-14T10:18:59Z",
       "googleCanonical": "https://www.fortedj.it/cookie",
       "userCanonical": "https://www.fortedj.it/cookie",
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -627,9 +601,7 @@
       "lastCrawlTime": "2026-09-22T02:41:31Z",
       "googleCanonical": "https://www.fortedj.it/de/cookie",
       "userCanonical": "https://www.fortedj.it/de/cookie",
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -642,9 +614,7 @@
       "lastCrawlTime": "2026-11-26T09:07:29Z",
       "googleCanonical": "https://www.fortedj.it/dj/genova",
       "userCanonical": "https://www.fortedj.it/dj/genova",
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
@@ -672,7 +642,9 @@
       "lastCrawlTime": "2026-11-12T20:46:26Z",
       "googleCanonical": "https://www.fortedj.it/dj/novi-ligure",
       "userCanonical": "https://www.fortedj.it/dj/novi-ligure",
-      "sitemaps": [],
+      "sitemaps": [
+        "https://www.fortedj.it/sitemap.xml"
+      ],
       "error": null
     },
     {
@@ -685,9 +657,7 @@
       "lastCrawlTime": "2026-11-26T21:10:22Z",
       "googleCanonical": "https://www.fortedj.it/dj/tortona",
       "userCanonical": "https://www.fortedj.it/dj/tortona",
-      "sitemaps": [
-        "https://www.fortedj.it/sitemap.xml"
-      ],
+      "sitemaps": [],
       "error": null
     },
     {
