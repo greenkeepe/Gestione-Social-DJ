@@ -304,6 +304,38 @@
       "status": "pronto",
       "istruzioniUtente": null,
       "pillarId": "sito-web"
+    },
+    {
+      "id": "66c934ee-08a9-469a-888d-64b62e042c4d",
+      "createdAt": "2026-12-08T07:04:52.649Z",
+      "formato": "sito",
+      "media": {
+        "source": "sito-web",
+        "mediaId": null,
+        "filename": "sito-DJ-a-Tortona.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/b6adfd6e-ad15-44bc-9ecd-a3856bce1bc7.png"
+      },
+      "caption": "Da Serravalle a Tortona ci metto 25 minuti, e sui Colli Tortonesi ci lavoro spesso tra agriturismi e ville.\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#sposi2027",
+        "#weddingday",
+        "#weddingdj",
+        "#weddingparty",
+        "#djmatrimonio",
+        "#discjockey",
+        "#djeventi",
+        "#djprofessionista",
+        "#weddingmusic",
+        "#lombardia",
+        "#matrimonioinpiemonte",
+        "#weddingpiemonte"
+      ],
+      "orarioProgrammato": "12:30",
+      "dataProgrammata": "2026-12-08",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "sito-web"
     }
   ]
 }
