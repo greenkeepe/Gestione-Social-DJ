@@ -312,9 +312,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-DJ-a-Tortona.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/b6adfd6e-ad15-44bc-9ecd-a3856bce1bc7.png"
+        "filename": "reel-sito-DJ-a-Tortona.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/f946426e-7c4b-48a1-b3a0-fc02606cd765.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/b6adfd6e-ad15-44bc-9ecd-a3856bce1bc7.png",
+          "mimeType": "image/png",
+          "filename": "sito-DJ-a-Tortona.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Da Serravalle a Tortona ci metto 25 minuti, e sui Colli Tortonesi ci lavoro spesso tra agriturismi e ville.\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
