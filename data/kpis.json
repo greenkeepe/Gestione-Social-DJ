@@ -1,9 +1,9 @@
 {
   "_istruzioni": "Statistiche aggregate aggiornate dall'Analytics Agent leggendo la Graph API (Insights). Popolato progressivamente una volta collegati i token reali.",
-  "ultimoAggiornamento": "2026-12-08T07:05:20.671Z",
+  "ultimoAggiornamento": "2026-12-09T07:13:14.952Z",
   "instagram": {
-    "followers": 389,
-    "followersTrend7g": 0,
+    "followers": 388,
+    "followersTrend7g": -1,
     "reachMedio30g": null,
     "engagementRateMedio30g": null
   },
