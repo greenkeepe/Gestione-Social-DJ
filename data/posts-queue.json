@@ -308,13 +308,19 @@
     {
       "id": "16d8dc30-c0b0-4414-92ab-d4f38d898d72",
       "createdAt": "2026-12-09T07:12:45.644Z",
-      "formato": "post",
+      "formato": "reel",
       "media": {
         "source": "testimonianza",
         "mediaId": null,
-        "filename": "testimonianza-Martino-F.-28-09-2025.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/5c79cbc1-a6b3-4c57-a5dc-27c4309cb25c.png"
+        "filename": "reel-testimonianza-Martino-F.-28-09-2025.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/bef213b9-1f13-422c-ae75-5e34425de368.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/5c79cbc1-a6b3-4c57-a5dc-27c4309cb25c.png",
+          "mimeType": "image/png",
+          "filename": "testimonianza-Martino-F.-28-09-2025.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Niente vale più le parole di chi ha vissuto la serata con noi.\n\n\"Molto disponibile e flessibile. Molti ospiti mi hanno fatto i complimenti per il Dj. Molto forte.\"\n— Martino F., Matrimonio\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
@@ -344,9 +350,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-DJ-a-Alessandria.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/86ad6f86-cd92-46a2-8255-351177dd5669.png"
+        "filename": "reel-sito-DJ-a-Alessandria.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/eb85050b-614b-41f1-85ac-8731df461220.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/86ad6f86-cd92-46a2-8255-351177dd5669.png",
+          "mimeType": "image/png",
+          "filename": "sito-DJ-a-Alessandria.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Alessandria e dintorni sono casa mia, da Serravalle Scrivia ci arrivo in 30 minuti. Tutti i dettagli sul sito.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
