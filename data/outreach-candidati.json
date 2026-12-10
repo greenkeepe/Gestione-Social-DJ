@@ -2,19 +2,19 @@
   "_istruzioni": "Scorta dei locali trovati su OpenStreetMap dall'Agente Esploratore (agents/outreach-agent.ts), per zona di ricerca. Gestita dall'agente: non serve modificarla a mano.",
   "zone": {
     "citta:novi ligure:20": {
-      "cercataIl": "2026-12-10T07:06:04.000Z",
+      "cercataIl": "2026-12-10T23:40:56.445Z",
       "trovati": 62
     },
     "citta:alessandria:20": {
-      "cercataIl": "2026-12-10T07:06:51.231Z",
+      "cercataIl": "2026-12-10T23:41:36.395Z",
       "trovati": 55
     },
     "provincia:AL": {
-      "cercataIl": "2026-12-10T07:07:34.476Z",
+      "cercataIl": "2026-12-10T23:42:20.248Z",
       "trovati": 106
     },
     "provincia:AT": {
-      "cercataIl": "2026-12-10T07:08:16.962Z",
+      "cercataIl": "2026-12-10T23:42:55.911Z",
       "trovati": 231
     }
   },

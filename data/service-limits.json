@@ -5,9 +5,9 @@
       "nome": "Cloudflare R2 (storage foto/video/Reel)",
       "limiteBytes": 10737418240,
       "sogliaPercentualePausa": 90,
-      "usoAttualeBytes": 1472953873,
-      "oggettiAttuali": 261,
-      "aggiornatoIl": "2026-12-10T07:05:04.060Z",
+      "usoAttualeBytes": 1475896251,
+      "oggettiAttuali": 262,
+      "aggiornatoIl": "2026-12-10T23:39:56.849Z",
       "pausatoIl": null
     },
     "anthropic": {
