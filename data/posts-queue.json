@@ -350,9 +350,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-Matrimoni.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/c4a28b3e-3876-4ce5-a9b7-a3dd05905016.png"
+        "filename": "reel-sito-Matrimoni.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/cd207ffa-af41-4207-b9a9-8a04e8d514bc.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/c4a28b3e-3876-4ce5-a9b7-a3dd05905016.png",
+          "mimeType": "image/png",
+          "filename": "sito-Matrimoni.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Dalla cerimonia al fine serata, ogni momento ha la sua musica. Tutti i dettagli sul sito, sezione Matrimoni.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
