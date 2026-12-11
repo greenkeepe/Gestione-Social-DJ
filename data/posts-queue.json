@@ -192,44 +192,6 @@
       "pillarId": "testimonianze"
     },
     {
-      "id": "88ecc942-1b95-416e-a18c-cc5a9b5554b4",
-      "createdAt": "2026-12-07T07:04:53.455Z",
-      "formato": "sito",
-      "media": {
-        "source": "sito-web",
-        "mediaId": null,
-        "filename": "reel-sito-Recensioni.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/4ea4d7ad-b10a-44d6-81b6-6308bc952541.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/afceb930-1e8d-4029-8ca5-d3f75375a93c.png",
-          "mimeType": "image/png",
-          "filename": "sito-Recensioni.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "5.0 su 5, recensioni vere di chi c'era davvero. Sul sito trovi tutte le storie, dai un'occhiata.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#djmatrimonio",
-        "#weddingdj",
-        "#matrimonio2027",
-        "#matrimonioitaliano",
-        "#weddingday",
-        "#weddingmusic",
-        "#discjockey",
-        "#djprofessionista",
-        "#animazionematrimonio",
-        "#serravallescrivia",
-        "#alessandria",
-        "#liguria"
-      ],
-      "orarioProgrammato": "18:30",
-      "dataProgrammata": "2026-12-07",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "sito-web"
-    },
-    {
       "id": "66c934ee-08a9-469a-888d-64b62e042c4d",
       "createdAt": "2026-12-08T07:04:52.649Z",
       "formato": "sito",
