@@ -2,44 +2,6 @@
   "_istruzioni": "Coda dei post pronti da pubblicare. Il Publishing Agent consuma da qui (status: pronto -> pubblicato). Puoi anche aggiungere post manualmente con status 'pronto'.",
   "queue": [
     {
-      "id": "d3540160-df66-4b30-b46d-f182878a7d84",
-      "createdAt": "2026-11-28T18:36:36.879Z",
-      "formato": "reel",
-      "media": {
-        "source": "telegram",
-        "mediaId": "88adacd8-fe19-4a32-b875-dbbb78724391",
-        "filename": "reel-telegram-1795890954437.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/83f7ff9b-6458-4e8d-affe-4d8cda015c00.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/dfbcd7df-3e89-4526-b2da-56ab7c0c490e.jpg",
-          "mimeType": "image/jpeg",
-          "filename": "telegram-1795890954437.jpg"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Una pausa tra un mix e l'altro, con una delle ospiti più speciali della serata. Si lavora anche così, sorridendo.\n\nSeguimi per altri momenti così: ne pubblico spesso.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#weddingday",
-        "#matrimonioitaliano",
-        "#weddingparty",
-        "#matrimonio2027",
-        "#weddingitaly",
-        "#discjockey",
-        "#djperfeste",
-        "#weddingmusic",
-        "#djwedding",
-        "#alessandria",
-        "#serravallescrivia",
-        "#lombardia"
-      ],
-      "orarioProgrammato": "12:30",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "playlist",
-      "dataProgrammata": "2026-12-08"
-    },
-    {
       "id": "038f0680-2a01-45b0-bc95-c714ee543daa",
       "createdAt": "2026-12-04T07:04:50.266Z",
       "formato": "reel",
