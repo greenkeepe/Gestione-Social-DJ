@@ -346,13 +346,19 @@
     {
       "id": "718f4b81-ed5b-4460-a185-44cf5620ada6",
       "createdAt": "2026-12-11T23:59:58.874Z",
-      "formato": "post",
+      "formato": "reel",
       "media": {
         "source": "testimonianza",
         "mediaId": null,
-        "filename": "testimonianza-Antonella-M.-26-01-2023.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/074b2c1a-5cf1-4728-8fbb-cbf4b7b61780.png"
+        "filename": "reel-testimonianza-Antonella-M.-26-01-2023.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/c5bd81d4-1706-4fd0-a70f-aa1dcf149ba2.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/074b2c1a-5cf1-4728-8fbb-cbf4b7b61780.png",
+          "mimeType": "image/png",
+          "filename": "testimonianza-Antonella-M.-26-01-2023.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Niente vale più le parole di chi ha vissuto la serata con noi.\n\n\"Che dire, stupendo! Avevamo in mente il nostro matrimonio proprio così. Ci ha fatto compagnia dalla cerimonia alla torta con la sua musica sempre azzeccata in ogni momento, ci ha fatto scatenare in pista anche i più anziani.\"\n— Antonella M., Matrimonio\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
@@ -382,9 +388,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-DJ-a-Novi-Ligure.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/b959bbe8-4087-4758-baa8-e561f9c1da6a.png"
+        "filename": "reel-sito-DJ-a-Novi-Ligure.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/c7fcbdca-bb9b-4099-a744-bb981aafe1dc.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/b959bbe8-4087-4758-baa8-e561f9c1da6a.png",
+          "mimeType": "image/png",
+          "filename": "sito-DJ-a-Novi-Ligure.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Novi Ligure è praticamente sotto casa, a 10 minuti da Serravalle. Sul sito trovi come lavoro tra colline, tenute e cascine della zona.\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
