@@ -342,6 +342,38 @@
       "status": "pronto",
       "istruzioniUtente": null,
       "pillarId": "sito-web"
+    },
+    {
+      "id": "6f6b3f09-951a-42c1-bba9-36f9bfa8fa50",
+      "createdAt": "2026-12-13T07:05:17.086Z",
+      "formato": "sito",
+      "media": {
+        "source": "sito-web",
+        "mediaId": null,
+        "filename": "sito-DJ-a-Serravalle-Scrivia.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/fc9ae992-d2f1-494b-b0a0-b0378c553450.png"
+      },
+      "caption": "Serravalle Scrivia è la mia base: matrimoni e feste qui e in tutta la Val Borbera, senza trasferte lunghe. Tutti i dettagli sul sito.\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#weddingday",
+        "#sposi2027",
+        "#weddingparty",
+        "#matrimonioitaliano",
+        "#weddingitaly",
+        "#djwedding",
+        "#discjockey",
+        "#djprofessionista",
+        "#djeventi",
+        "#liguria",
+        "#matrimonioinpiemonte",
+        "#piemonte"
+      ],
+      "orarioProgrammato": "21:15",
+      "dataProgrammata": "2026-12-13",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "sito-web"
     }
   ]
 }
