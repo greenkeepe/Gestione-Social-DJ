@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T16:45:51.080Z",
-  "sourceGeneratedAt": "2026-12-07T16:40:31.658Z",
+  "generatedAt": "2026-12-14T22:04:19.876Z",
+  "sourceGeneratedAt": "2026-12-14T21:58:59.020Z",
   "period": {
-    "startDate": "2026-11-06",
-    "endDate": "2026-12-04"
+    "startDate": "2026-11-13",
+    "endDate": "2026-12-11"
   },
   "rules": {
     "positionRange": [
