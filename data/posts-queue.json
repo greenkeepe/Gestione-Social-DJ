@@ -2,44 +2,6 @@
   "_istruzioni": "Coda dei post pronti da pubblicare. Il Publishing Agent consuma da qui (status: pronto -> pubblicato). Puoi anche aggiungere post manualmente con status 'pronto'.",
   "queue": [
     {
-      "id": "038f0680-2a01-45b0-bc95-c714ee543daa",
-      "createdAt": "2026-12-04T07:04:50.266Z",
-      "formato": "reel",
-      "media": {
-        "source": "testimonianza",
-        "mediaId": null,
-        "filename": "reel-testimonianza-Martina-M.-26-06-2023.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/d63e578d-914b-47f9-aef1-ed015733f607.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/fd3bb5a6-d875-49d5-ae27-9665f2301431.png",
-          "mimeType": "image/png",
-          "filename": "testimonianza-Martina-M.-26-06-2023.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Niente vale più le parole di chi ha vissuto la serata con noi.\n\n\"Il DJ al nostro matrimonio è stato semplicemente eccezionale! Ha saputo creare l'atmosfera perfetta, con una selezione musicale che ha fatto ballare tutti i nostri ospiti. La sua professionalità e la sua capacità di coinvolgere il pubblico hanno reso la serata indimenticabile.\"\n— Martina M., Matrimonio\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#weddingday",
-        "#djmatrimonio",
-        "#weddingitaly",
-        "#matrimonioitaliano",
-        "#sposi2027",
-        "#animazionematrimonio",
-        "#musicapermatrimoni",
-        "#djeventi",
-        "#weddingmusic",
-        "#matrimonioinpiemonte",
-        "#piemonte",
-        "#liguria"
-      ],
-      "orarioProgrammato": "12:30",
-      "dataProgrammata": "2026-12-09",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "testimonianze"
-    },
-    {
       "id": "259faa67-56ba-4dc4-805c-d63e92e78d40",
       "createdAt": "2026-12-04T15:30:02.325Z",
       "formato": "reel",
