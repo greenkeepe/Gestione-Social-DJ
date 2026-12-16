@@ -116,44 +116,6 @@
       "pillarId": "testimonianze"
     },
     {
-      "id": "a5202e55-66f9-4ddb-b60a-5234f81ef0e3",
-      "createdAt": "2026-12-10T07:04:55.144Z",
-      "formato": "sito",
-      "media": {
-        "source": "sito-web",
-        "mediaId": null,
-        "filename": "reel-sito-Matrimoni.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/cd207ffa-af41-4207-b9a9-8a04e8d514bc.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/c4a28b3e-3876-4ce5-a9b7-a3dd05905016.png",
-          "mimeType": "image/png",
-          "filename": "sito-Matrimoni.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Dalla cerimonia al fine serata, ogni momento ha la sua musica. Tutti i dettagli sul sito, sezione Matrimoni.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#matrimonioitaliano",
-        "#matrimonio2027",
-        "#weddingparty",
-        "#weddingdj",
-        "#djmatrimonio",
-        "#djeventi",
-        "#djperfeste",
-        "#discjockey",
-        "#weddingmusic",
-        "#weddingpiemonte",
-        "#liguria",
-        "#matrimonioinpiemonte"
-      ],
-      "orarioProgrammato": "12:30",
-      "dataProgrammata": "2026-12-10",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "sito-web"
-    },
-    {
       "id": "718f4b81-ed5b-4460-a185-44cf5620ada6",
       "createdAt": "2026-12-11T23:59:58.874Z",
       "formato": "reel",
