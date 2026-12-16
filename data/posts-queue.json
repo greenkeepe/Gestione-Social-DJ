@@ -418,6 +418,38 @@
       "status": "pronto",
       "istruzioniUtente": null,
       "pillarId": "sito-web"
+    },
+    {
+      "id": "c66ac87f-0cae-450b-9a9f-5cdbf2851398",
+      "createdAt": "2026-12-16T02:43:10.466Z",
+      "formato": "sito",
+      "media": {
+        "source": "sito-web",
+        "mediaId": null,
+        "filename": "sito-Gallery.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/adf5f55a-23a5-42f5-8a5e-9e68ce88571c.png"
+      },
+      "caption": "Momenti veri, non solo foto. Nel sito trovate matrimoni, party e eventi raccontati come sono andati davvero.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#weddingdj",
+        "#matrimonioitaliano",
+        "#weddingday",
+        "#sposi2027",
+        "#weddingparty",
+        "#djperfeste",
+        "#djeventi",
+        "#weddingmusic",
+        "#djwedding",
+        "#serravallescrivia",
+        "#weddingpiemonte",
+        "#alessandria"
+      ],
+      "orarioProgrammato": "12:30",
+      "dataProgrammata": "2026-12-16",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "sito-web"
     }
   ]
 }
