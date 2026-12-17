@@ -342,6 +342,38 @@
       "status": "pronto",
       "istruzioniUtente": null,
       "pillarId": "sito-web"
+    },
+    {
+      "id": "eb36e62c-a73d-4104-aa98-e670d3ab5d50",
+      "createdAt": "2026-12-17T07:05:23.916Z",
+      "formato": "sito",
+      "media": {
+        "source": "sito-web",
+        "mediaId": null,
+        "filename": "sito-DJ-a-Genova.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/96f84522-ad95-45c1-98b3-1eb79c98c276.png"
+      },
+      "caption": "Genova e la Liguria sono il mio terreno di gioco preferito: dalla base a Serravalle ci arrivo in 45 minuti. Tutti i dettagli sul sito.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#sposi2027",
+        "#djmatrimonio",
+        "#weddingdj",
+        "#weddingday",
+        "#matrimonioitaliano",
+        "#discjockey",
+        "#djprofessionista",
+        "#djeventi",
+        "#djwedding",
+        "#serravallescrivia",
+        "#alessandria",
+        "#piemonte"
+      ],
+      "orarioProgrammato": "18:30",
+      "dataProgrammata": "2026-12-17",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "sito-web"
     }
   ]
 }
