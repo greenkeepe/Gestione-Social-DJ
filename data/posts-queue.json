@@ -350,9 +350,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-DJ-a-Genova.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/96f84522-ad95-45c1-98b3-1eb79c98c276.png"
+        "filename": "reel-sito-DJ-a-Genova.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/1379f9db-6767-4d84-b165-ee35dd268d4d.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/96f84522-ad95-45c1-98b3-1eb79c98c276.png",
+          "mimeType": "image/png",
+          "filename": "sito-DJ-a-Genova.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Genova e la Liguria sono il mio terreno di gioco preferito: dalla base a Serravalle ci arrivo in 45 minuti. Tutti i dettagli sul sito.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
