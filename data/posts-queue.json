@@ -350,9 +350,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-DJ-a-Acqui-Terme.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/cb16e92c-5d51-4e33-aacc-c20fe3ed6430.png"
+        "filename": "reel-sito-DJ-a-Acqui-Terme.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/b946262f-a373-4f3c-8428-311bdb028498.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/cb16e92c-5d51-4e33-aacc-c20fe3ed6430.png",
+          "mimeType": "image/png",
+          "filename": "sito-DJ-a-Acqui-Terme.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Acqui Terme e l'Alto Monferrato, colline e vigneti: location da sogno per un matrimonio. Trovi tutti i dettagli sul sito.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
