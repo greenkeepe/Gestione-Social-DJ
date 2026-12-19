@@ -2,44 +2,6 @@
   "_istruzioni": "Coda dei post pronti da pubblicare. Il Publishing Agent consuma da qui (status: pronto -> pubblicato). Puoi anche aggiungere post manualmente con status 'pronto'.",
   "queue": [
     {
-      "id": "16d8dc30-c0b0-4414-92ab-d4f38d898d72",
-      "createdAt": "2026-12-09T07:12:45.644Z",
-      "formato": "reel",
-      "media": {
-        "source": "testimonianza",
-        "mediaId": null,
-        "filename": "reel-testimonianza-Martino-F.-28-09-2025.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/bef213b9-1f13-422c-ae75-5e34425de368.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/5c79cbc1-a6b3-4c57-a5dc-27c4309cb25c.png",
-          "mimeType": "image/png",
-          "filename": "testimonianza-Martino-F.-28-09-2025.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Niente vale più le parole di chi ha vissuto la serata con noi.\n\n\"Molto disponibile e flessibile. Molti ospiti mi hanno fatto i complimenti per il Dj. Molto forte.\"\n— Martino F., Matrimonio\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#sposi2027",
-        "#weddingparty",
-        "#weddingdj",
-        "#matrimonio2027",
-        "#weddingday",
-        "#djeventi",
-        "#djwedding",
-        "#djperfeste",
-        "#musicapermatrimoni",
-        "#liguria",
-        "#lombardia",
-        "#piemonte"
-      ],
-      "orarioProgrammato": "21:15",
-      "dataProgrammata": "2026-12-13",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "testimonianze"
-    },
-    {
       "id": "718f4b81-ed5b-4460-a185-44cf5620ada6",
       "createdAt": "2026-12-11T23:59:58.874Z",
       "formato": "reel",
