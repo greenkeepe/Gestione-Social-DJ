@@ -78,44 +78,6 @@
       "pillarId": "testimonianze"
     },
     {
-      "id": "a51bbdfe-c346-474d-a30a-bf6f0d8740e4",
-      "createdAt": "2026-12-14T07:04:50.990Z",
-      "formato": "sito",
-      "media": {
-        "source": "sito-web",
-        "mediaId": null,
-        "filename": "reel-sito-Home.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/dc9abc56-71e8-4282-98ac-82d598fbbf59.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/87a9763f-7402-44ca-9234-be8761c9e77b.png",
-          "mimeType": "image/png",
-          "filename": "sito-Home.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Un attimo diventa ricordo quando la musica è quella giusta. Sul sito trovi tutto il resto.\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#matrimonioitaliano",
-        "#weddingitaly",
-        "#weddingparty",
-        "#matrimonio2027",
-        "#weddingdj",
-        "#animazionematrimonio",
-        "#djprofessionista",
-        "#musicapermatrimoni",
-        "#discjockey",
-        "#matrimonioinpiemonte",
-        "#alessandria",
-        "#serravallescrivia"
-      ],
-      "orarioProgrammato": "12:30",
-      "dataProgrammata": "2026-12-14",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "sito-web"
-    },
-    {
       "id": "ca88c1b6-a65e-475a-b5c0-d7348412253c",
       "createdAt": "2026-12-15T02:58:46.854Z",
       "formato": "sito",
