@@ -6,6 +6,13 @@
       "identita": "Agente AI Reel Maker",
       "status": "nessuna-azione",
       "riepilogo": "Nessun video grezzo in coda per l'AI Reel Maker.",
+      "timestamp": "2026-12-19T20:08:27.092Z"
+    },
+    {
+      "agente": "Regista",
+      "identita": "Agente AI Reel Maker",
+      "status": "nessuna-azione",
+      "riepilogo": "Nessun video grezzo in coda per l'AI Reel Maker.",
       "timestamp": "2026-12-19T16:47:48.706Z"
     },
     {
@@ -3509,13 +3516,6 @@
       "status": "ok",
       "riepilogo": "Vetrina del sito pronta (\"DJ a Serravalle Scrivia\"), programmata per il 2026-11-26 alle 12:30.",
       "timestamp": "2026-11-26T07:04:53.628Z"
-    },
-    {
-      "agente": "Copy",
-      "identita": "Agente Contenuti",
-      "status": "nessuna-azione",
-      "riepilogo": "Nessun contenuto in attesa di didascalia oggi.",
-      "timestamp": "2026-11-26T07:04:46.708Z"
     }
   ]
 }
