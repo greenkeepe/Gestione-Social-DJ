@@ -312,9 +312,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-FAQ.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/40bd3d7b-3c8f-4c30-8e30-f897ad38ce9e.png"
+        "filename": "reel-sito-FAQ.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/4ac92ab7-67a5-46ae-a0c3-9e88de29e695.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/40bd3d7b-3c8f-4c30-8e30-f897ad38ce9e.png",
+          "mimeType": "image/png",
+          "filename": "sito-FAQ.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Le domande che mi fate più spesso, raccolte in un'unica pagina. Dai un'occhiata se ti stai informando per il tuo evento.\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
