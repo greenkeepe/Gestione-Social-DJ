@@ -6,6 +6,13 @@
       "identita": "Agente AI Reel Maker",
       "status": "nessuna-azione",
       "riepilogo": "Nessun video grezzo in coda per l'AI Reel Maker.",
+      "timestamp": "2026-12-19T01:05:28.860Z"
+    },
+    {
+      "agente": "Regista",
+      "identita": "Agente AI Reel Maker",
+      "status": "nessuna-azione",
+      "riepilogo": "Nessun video grezzo in coda per l'AI Reel Maker.",
       "timestamp": "2026-12-18T21:44:42.836Z"
     },
     {
@@ -3509,13 +3516,6 @@
       "status": "ok",
       "riepilogo": "KPI aggiornati: 387 follower Instagram, 1 lead attivi.",
       "timestamp": "2026-11-25T07:05:19.445Z"
-    },
-    {
-      "agente": "Portavoce",
-      "identita": "Agente Risposte Pubbliche",
-      "status": "nessuna-azione",
-      "riepilogo": "Nessun nuovo commento a cui rispondere da quando ho controllato l'ultima volta.",
-      "timestamp": "2026-11-25T07:05:07.561Z"
     }
   ]
 }
