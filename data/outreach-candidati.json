@@ -2,19 +2,19 @@
   "_istruzioni": "Scorta dei locali trovati su OpenStreetMap dall'Agente Esploratore (agents/outreach-agent.ts), per zona di ricerca. Gestita dall'agente: non serve modificarla a mano.",
   "zone": {
     "citta:novi ligure:20": {
-      "cercataIl": "2026-12-19T07:06:28.078Z",
-      "trovati": 62
+      "cercataIl": "2026-12-20T07:06:19.005Z",
+      "trovati": 63
     },
     "citta:alessandria:20": {
-      "cercataIl": "2026-12-19T07:07:03.824Z",
+      "cercataIl": "2026-12-20T07:07:08.688Z",
       "trovati": 55
     },
     "provincia:AL": {
-      "cercataIl": "2026-12-19T07:07:37.608Z",
+      "cercataIl": "2026-12-20T07:07:47.867Z",
       "trovati": 106
     },
     "provincia:AT": {
-      "cercataIl": "2026-12-19T07:08:22.600Z",
+      "cercataIl": "2026-12-20T07:08:36.919Z",
       "trovati": 231
     }
   },
@@ -3368,6 +3368,16 @@
       "indirizzo": "Via Calcinara Ottone 6 Tortona",
       "nomeDaEventi": false,
       "zona": "citta:alessandria:20"
+    },
+    {
+      "osmId": "node/14503275167",
+      "nome": "L'Alfiere",
+      "categoria": "restaurant",
+      "sitoWeb": "https://www.alfieretrisobbio.com/",
+      "emailOsm": null,
+      "indirizzo": "Via De Rossi 20a Trisobbio",
+      "nomeDaEventi": false,
+      "zona": "citta:novi ligure:20"
     }
   ],
   "esaminati": {
