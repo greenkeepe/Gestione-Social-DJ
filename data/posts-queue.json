@@ -270,13 +270,19 @@
     {
       "id": "1f917f31-cad9-40a8-828f-d40635f83fe9",
       "createdAt": "2026-12-20T07:04:55.343Z",
-      "formato": "post",
+      "formato": "reel",
       "media": {
         "source": "testimonianza",
         "mediaId": null,
-        "filename": "testimonianza-Annarita-D.-08-10-2021.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/97f4482e-3581-43ce-8d3f-0549ca42705e.png"
+        "filename": "reel-testimonianza-Annarita-D.-08-10-2021.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/75a2f75d-ec14-4d82-8add-9dff4cb58cc4.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/97f4482e-3581-43ce-8d3f-0549ca42705e.png",
+          "mimeType": "image/png",
+          "filename": "testimonianza-Annarita-D.-08-10-2021.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Recensioni così sono il motivo per cui faccio questo lavoro.\n\n\"Andrea è stato fantastico, partecipando in totale alla nostra festa, non solo dietro la console. Disponibile in tutto, sempre sorridente e ballerino in pista, al momento giusto. Ha gestito molto bene le tempistiche e la tipologia di musica.\"\n— Annarita D., Matrimonio\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
@@ -306,9 +312,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-Servizi.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/3ea1dfe0-cd52-4052-a216-b8e36bb50408.png"
+        "filename": "reel-sito-Servizi.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/297051d5-5ccd-4cc0-9b7e-0dd7c83f0495.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/3ea1dfe0-cd52-4052-a216-b8e36bb50408.png",
+          "mimeType": "image/png",
+          "filename": "sito-Servizi.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "DJ set, audio, luci, fumo: tutto curato nei minimi dettagli per far girare bene la serata. Dettagli sul sito.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
