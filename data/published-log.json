@@ -2,6 +2,30 @@
   "_istruzioni": "Storico di tutto ciò che è stato pubblicato realmente, con id post Meta, orario, e metriche raccolte successivamente dall'Analytics Agent.",
   "log": [
     {
+      "queueId": "ca88c1b6-a65e-475a-b5c0-d7348412253c",
+      "timestamp": "2026-12-20T21:10:56.167Z",
+      "instagramId": "18066537005549947",
+      "facebookId": "2220016811960346",
+      "instagramStoryId": "18108367979038813",
+      "formato": "sito",
+      "pillarId": "sito-web",
+      "hashtags": [
+        "#matrimonioitaliano",
+        "#weddingitaly",
+        "#matrimonio2027",
+        "#weddingday",
+        "#sposi2027",
+        "#musicapermatrimoni",
+        "#discjockey",
+        "#weddingmusic",
+        "#djwedding",
+        "#matrimonioinpiemonte",
+        "#lombardia",
+        "#piemonte"
+      ],
+      "punteggio": null
+    },
+    {
       "queueId": "718f4b81-ed5b-4460-a185-44cf5620ada6",
       "timestamp": "2026-12-20T16:56:01.972Z",
       "instagramId": "18215495407372813",

@@ -2,6 +2,13 @@
   "_istruzioni": "Log delle esecuzioni giornaliere di ogni agente, mostrato nella dashboard sezione 'Agenti' per sapere chi ha fatto cosa e quando, ed eventuali errori.",
   "runs": [
     {
+      "agente": "Editore",
+      "identita": "Agente Pubblicazione",
+      "status": "ok",
+      "riepilogo": "Pubblicato su Instagram (18066537005549947) e Facebook (2220016811960346). + Storia IG pubblicata.",
+      "timestamp": "2026-12-20T21:10:56.169Z"
+    },
+    {
       "agente": "Regista",
       "identita": "Agente AI Reel Maker",
       "status": "nessuna-azione",
@@ -3509,13 +3516,6 @@
       "status": "ok",
       "riepilogo": "Vetrina del sito pronta (\"Contatti\"), programmata per il 2026-11-27 alle 21:15.",
       "timestamp": "2026-11-27T07:04:52.390Z"
-    },
-    {
-      "agente": "Copy",
-      "identita": "Agente Contenuti",
-      "status": "nessuna-azione",
-      "riepilogo": "Nessun contenuto in attesa di didascalia oggi.",
-      "timestamp": "2026-11-27T07:04:46.838Z"
     }
   ]
 }
