@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T21:58:59.020Z",
+  "generatedAt": "2026-12-21T12:36:25.169Z",
   "period": {
-    "startDate": "2026-11-13",
-    "endDate": "2026-12-11"
+    "startDate": "2026-11-20",
+    "endDate": "2026-12-18"
   },
   "totals": {
     "clicks": 5,
-    "impressions": 313
+    "impressions": 315
   },
   "byQueryPage": [
     {
@@ -41,6 +41,16 @@
     },
     {
       "keys": [
+        "dj alessandria",
+        "https://www.fortedj.it/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "keys": [
         "dj boldro",
         "https://www.fortedj.it/fr"
       ],
@@ -48,16 +58,6 @@
       "impressions": 19,
       "ctr": 0,
       "position": 44.10526315789474
-    },
-    {
-      "keys": [
-        "dj feste private torino",
-        "https://www.fortedj.it/eventi"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 95
     },
     {
       "keys": [
@@ -85,9 +85,9 @@
         "https://www.fortedj.it/"
       ],
       "clicks": 0,
-      "impressions": 57,
+      "impressions": 51,
       "ctr": 0,
-      "position": 34.96491228070175
+      "position": 27.901960784313726
     },
     {
       "keys": [
@@ -95,9 +95,9 @@
         "https://www.fortedj.it/dj/genova"
       ],
       "clicks": 0,
-      "impressions": 52,
+      "impressions": 51,
       "ctr": 0,
-      "position": 57.40384615384615
+      "position": 50.98039215686274
     },
     {
       "keys": [
@@ -105,9 +105,9 @@
         "https://www.fortedj.it/matrimoni"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 8,
       "ctr": 0,
-      "position": 89.2
+      "position": 85.75
     },
     {
       "keys": [
@@ -142,22 +142,12 @@
     {
       "keys": [
         "dj per feste private a chiavari",
-        "https://www.fortedj.it/"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 50
-    },
-    {
-      "keys": [
-        "dj per feste private a chiavari",
         "https://www.fortedj.it/dj/genova"
       ],
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 10,
       "ctr": 0,
-      "position": 29
+      "position": 28.8
     },
     {
       "keys": [
@@ -165,9 +155,9 @@
         "https://www.fortedj.it/eventi"
       ],
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0,
-      "position": 48.333333333333336
+      "position": 47.875
     },
     {
       "keys": [
@@ -177,7 +167,7 @@
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
-      "position": 24.5
+      "position": 23
     },
     {
       "keys": [
@@ -211,13 +201,23 @@
     },
     {
       "keys": [
+        "dj vicino a me",
+        "https://www.fortedj.it/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "keys": [
         "forte dj",
         "https://www.fortedj.it/"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 1.6666666666666665
+      "position": 1.5
     },
     {
       "keys": [
@@ -251,6 +251,26 @@
     },
     {
       "keys": [
+        "hochzeits dj italien",
+        "https://www.fortedj.it/de"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 83
+    },
+    {
+      "keys": [
+        "hochzeits dj italien",
+        "https://www.fortedj.it/de/matrimoni"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 18
+    },
+    {
+      "keys": [
         "i migliori",
         "https://www.fortedj.it/"
       ],
@@ -261,79 +281,36 @@
     },
     {
       "keys": [
+        "italienische hochzeit dj",
+        "https://www.fortedj.it/de/matrimoni"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 12
+    },
+    {
+      "keys": [
+        "lezioni dj",
+        "https://www.fortedj.it/"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
         "musica matrimonio alessandria",
         "https://www.fortedj.it/dj/alessandria"
       ],
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 12,
       "ctr": 0,
-      "position": 35.5
+      "position": 34.583333333333336
     }
   ],
   "byDate": [
-    {
-      "keys": [
-        "2026-11-13"
-      ],
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0,
-      "position": 28.8
-    },
-    {
-      "keys": [
-        "2026-11-14"
-      ],
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 23.2
-    },
-    {
-      "keys": [
-        "2026-11-15"
-      ],
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 56.333333333333336
-    },
-    {
-      "keys": [
-        "2026-11-16"
-      ],
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 31.142857142857142
-    },
-    {
-      "keys": [
-        "2026-11-17"
-      ],
-      "clicks": 0,
-      "impressions": 11,
-      "ctr": 0,
-      "position": 23.272727272727273
-    },
-    {
-      "keys": [
-        "2026-11-18"
-      ],
-      "clicks": 0,
-      "impressions": 9,
-      "ctr": 0,
-      "position": 37.55555555555556
-    },
-    {
-      "keys": [
-        "2026-11-19"
-      ],
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 14.428571428571429
-    },
     {
       "keys": [
         "2026-11-20"
@@ -531,6 +508,69 @@
       "impressions": 18,
       "ctr": 0.05555555555555555,
       "position": 18.22222222222222
+    },
+    {
+      "keys": [
+        "2026-12-12"
+      ],
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 14.545454545454545
+    },
+    {
+      "keys": [
+        "2026-12-13"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 18.857142857142858
+    },
+    {
+      "keys": [
+        "2026-12-14"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 21.875
+    },
+    {
+      "keys": [
+        "2026-12-15"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 17.833333333333332
+    },
+    {
+      "keys": [
+        "2026-12-16"
+      ],
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 19.733333333333334
+    },
+    {
+      "keys": [
+        "2026-12-17"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 12.666666666666666
+    },
+    {
+      "keys": [
+        "2026-12-18"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 31.5
     }
   ]
 }
