@@ -274,9 +274,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-DJ-a-Tortona.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/337d8407-8b37-4835-ad40-93e647c6b18f.png"
+        "filename": "reel-sito-DJ-a-Tortona.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/81657c11-548b-460b-8253-4499958424ea.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/337d8407-8b37-4835-ad40-93e647c6b18f.png",
+          "mimeType": "image/png",
+          "filename": "sito-DJ-a-Tortona.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Tortona e i Colli Tortonesi, 25 minuti da Serravalle: musica su misura tra vigneti e agriturismi. Tutti i dettagli sul sito.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
