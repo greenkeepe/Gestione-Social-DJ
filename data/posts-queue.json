@@ -2,44 +2,6 @@
   "_istruzioni": "Coda dei post pronti da pubblicare. Il Publishing Agent consuma da qui (status: pronto -> pubblicato). Puoi anche aggiungere post manualmente con status 'pronto'.",
   "queue": [
     {
-      "id": "002a8306-1ea3-4848-b6fb-905cd1253e5c",
-      "createdAt": "2026-12-14T07:04:42.903Z",
-      "formato": "reel",
-      "media": {
-        "source": "testimonianza",
-        "mediaId": null,
-        "filename": "reel-testimonianza-Luca-E.-31-01-2024.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/b949d5e3-8be1-457d-8ac4-b7229dd6b60c.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/c1a25314-9909-49b4-a714-da4cc3587d48.png",
-          "mimeType": "image/png",
-          "filename": "testimonianza-Luca-E.-31-01-2024.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Le parole più belle sono quelle di chi c'era, grazie davvero.\n\n\"Il DJ ha reso il mio compleanno assolutamente fantastico! La sua selezione musicale coinvolgente ha mantenuto l'energia alta per tutta la festa.\"\n— Luca E., Compleanno\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#weddingday",
-        "#djmatrimonio",
-        "#sposi2027",
-        "#matrimonio2027",
-        "#matrimonioitaliano",
-        "#weddingmusic",
-        "#animazionematrimonio",
-        "#discjockey",
-        "#djwedding",
-        "#matrimonioinpiemonte",
-        "#piemonte",
-        "#liguria"
-      ],
-      "orarioProgrammato": "12:30",
-      "dataProgrammata": "2026-12-15",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "testimonianze"
-    },
-    {
       "id": "c66ac87f-0cae-450b-9a9f-5cdbf2851398",
       "createdAt": "2026-12-16T02:43:10.466Z",
       "formato": "sito",
