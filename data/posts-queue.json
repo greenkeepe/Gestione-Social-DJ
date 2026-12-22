@@ -228,6 +228,70 @@
       "status": "pronto",
       "istruzioniUtente": null,
       "pillarId": "sito-web"
+    },
+    {
+      "id": "9d9b6d43-9f74-4a34-b3a9-f938c4619a3a",
+      "createdAt": "2026-12-22T07:04:47.200Z",
+      "formato": "post",
+      "media": {
+        "source": "testimonianza",
+        "mediaId": null,
+        "filename": "testimonianza-Claudia-M.-10-09-2023.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/f06df971-a19b-4e2f-8e70-386f73cf2797.png"
+      },
+      "caption": "Le parole più belle sono quelle di chi c'era, grazie davvero.\n\n\"Andrea ha accompagnato con le sue compilation una serata di cena con danze tra amici. Ha capito le nostre esigenze e ci siamo veramente divertiti.\"\n— Claudia M., Cena con musica\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#weddingday",
+        "#weddingitaly",
+        "#djmatrimonio",
+        "#weddingdj",
+        "#matrimonioitaliano",
+        "#djperfeste",
+        "#animazionematrimonio",
+        "#weddingmusic",
+        "#djeventi",
+        "#weddingpiemonte",
+        "#liguria",
+        "#matrimonioinpiemonte"
+      ],
+      "orarioProgrammato": "18:30",
+      "dataProgrammata": "2026-12-22",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "testimonianze"
+    },
+    {
+      "id": "cafc5e68-abf3-44ed-a8e5-38bf5d780b06",
+      "createdAt": "2026-12-22T07:04:55.431Z",
+      "formato": "sito",
+      "media": {
+        "source": "sito-web",
+        "mediaId": null,
+        "filename": "sito-Home.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/8c5563d8-7e15-442b-91e3-a96ff983ff6b.png"
+      },
+      "caption": "Ogni matrimonio ha la sua musica, ogni ricordo la sua colonna sonora. Il sito è aggiornato, dateci un'occhiata.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#matrimonio2027",
+        "#djmatrimonio",
+        "#matrimonioitaliano",
+        "#sposi2027",
+        "#weddingitaly",
+        "#animazionematrimonio",
+        "#djperfeste",
+        "#djprofessionista",
+        "#djeventi",
+        "#lombardia",
+        "#serravallescrivia",
+        "#liguria"
+      ],
+      "orarioProgrammato": "18:30",
+      "dataProgrammata": "2026-12-22",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "sito-web"
     }
   ]
 }
