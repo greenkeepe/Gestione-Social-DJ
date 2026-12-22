@@ -2,6 +2,13 @@
   "_istruzioni": "Log delle esecuzioni giornaliere di ogni agente, mostrato nella dashboard sezione 'Agenti' per sapere chi ha fatto cosa e quando, ed eventuali errori.",
   "runs": [
     {
+      "agente": "Regista",
+      "identita": "Agente AI Reel Maker",
+      "status": "ok",
+      "riepilogo": "Reel da immagini con Regia: 2/2 contenuti trasformati in Reel (musica, transizioni, finale con contatti; didascalie e orari invariati).",
+      "timestamp": "2026-12-22T07:10:19.714Z"
+    },
+    {
       "agente": "Direttore",
       "identita": "Agente Master / Orchestratore",
       "status": "ok",
@@ -3509,13 +3516,6 @@
       "status": "ok",
       "riepilogo": "1 contenuti (foto o Reel già montati) messi in coda per la didascalia.",
       "timestamp": "2026-11-28T07:45:30.809Z"
-    },
-    {
-      "agente": "Regista",
-      "identita": "Agente AI Reel Maker",
-      "status": "ok",
-      "riepilogo": "Reel creato da \"telegram-1795851766626.mp4\" (categoria festa, stile dynamic, 13s) e messo in coda per la didascalia e la pubblicazione automatica.",
-      "timestamp": "2026-11-28T07:44:43.422Z"
     }
   ]
 }

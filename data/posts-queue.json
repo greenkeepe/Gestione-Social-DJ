@@ -232,13 +232,19 @@
     {
       "id": "9d9b6d43-9f74-4a34-b3a9-f938c4619a3a",
       "createdAt": "2026-12-22T07:04:47.200Z",
-      "formato": "post",
+      "formato": "reel",
       "media": {
         "source": "testimonianza",
         "mediaId": null,
-        "filename": "testimonianza-Claudia-M.-10-09-2023.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/f06df971-a19b-4e2f-8e70-386f73cf2797.png"
+        "filename": "reel-testimonianza-Claudia-M.-10-09-2023.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/0a5aea85-15f9-4c8c-810b-c23d281ad8ec.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/f06df971-a19b-4e2f-8e70-386f73cf2797.png",
+          "mimeType": "image/png",
+          "filename": "testimonianza-Claudia-M.-10-09-2023.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Le parole più belle sono quelle di chi c'era, grazie davvero.\n\n\"Andrea ha accompagnato con le sue compilation una serata di cena con danze tra amici. Ha capito le nostre esigenze e ci siamo veramente divertiti.\"\n— Claudia M., Cena con musica\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
@@ -268,9 +274,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-Home.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/8c5563d8-7e15-442b-91e3-a96ff983ff6b.png"
+        "filename": "reel-sito-Home.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/dc81a1f1-2c11-4265-afd5-6efa14d3b00e.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/8c5563d8-7e15-442b-91e3-a96ff983ff6b.png",
+          "mimeType": "image/png",
+          "filename": "sito-Home.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Ogni matrimonio ha la sua musica, ogni ricordo la sua colonna sonora. Il sito è aggiornato, dateci un'occhiata.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
