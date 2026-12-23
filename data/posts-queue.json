@@ -228,6 +228,38 @@
       "status": "pronto",
       "istruzioniUtente": null,
       "pillarId": "sito-web"
+    },
+    {
+      "id": "40ffa452-9ab5-43b6-b612-a654ec8d0fb4",
+      "createdAt": "2026-12-23T07:05:04.231Z",
+      "formato": "sito",
+      "media": {
+        "source": "sito-web",
+        "mediaId": null,
+        "filename": "sito-Recensioni.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/c3c5ebac-08fd-46c3-9683-cac0aa6f2496.png"
+      },
+      "caption": "Le parole più belle sono quelle di chi c'era davvero. 5.0 su Musiqua, recensioni vere.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#djmatrimonio",
+        "#weddingitaly",
+        "#weddingdj",
+        "#sposi2027",
+        "#matrimonio2027",
+        "#animazionematrimonio",
+        "#djprofessionista",
+        "#weddingmusic",
+        "#djperfeste",
+        "#piemonte",
+        "#serravallescrivia",
+        "#weddingpiemonte"
+      ],
+      "orarioProgrammato": "12:30",
+      "dataProgrammata": "2026-12-23",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "sito-web"
     }
   ]
 }
