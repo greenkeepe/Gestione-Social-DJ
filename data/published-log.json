@@ -2,6 +2,30 @@
   "_istruzioni": "Storico di tutto ciò che è stato pubblicato realmente, con id post Meta, orario, e metriche raccolte successivamente dall'Analytics Agent.",
   "log": [
     {
+      "queueId": "9d9b6d43-9f74-4a34-b3a9-f938c4619a3a",
+      "timestamp": "2026-12-23T18:44:45.656Z",
+      "instagramId": "18003162594020271",
+      "facebookId": "1648007203120043",
+      "instagramStoryId": "18462075577127619",
+      "formato": "reel",
+      "pillarId": "testimonianze",
+      "hashtags": [
+        "#weddingday",
+        "#weddingitaly",
+        "#djmatrimonio",
+        "#weddingdj",
+        "#matrimonioitaliano",
+        "#djperfeste",
+        "#animazionematrimonio",
+        "#weddingmusic",
+        "#djeventi",
+        "#weddingpiemonte",
+        "#liguria",
+        "#matrimonioinpiemonte"
+      ],
+      "punteggio": null
+    },
+    {
       "queueId": "eb36e62c-a73d-4104-aa98-e670d3ab5d50",
       "timestamp": "2026-12-23T01:05:13.161Z",
       "instagramId": "18112668611216805",
