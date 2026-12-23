@@ -236,9 +236,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-Recensioni.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/c3c5ebac-08fd-46c3-9683-cac0aa6f2496.png"
+        "filename": "reel-sito-Recensioni.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/a35e2c54-c645-488c-8cb6-5fdd912cee88.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/c3c5ebac-08fd-46c3-9683-cac0aa6f2496.png",
+          "mimeType": "image/png",
+          "filename": "sito-Recensioni.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Le parole più belle sono quelle di chi c'era davvero. 5.0 su Musiqua, recensioni vere.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
