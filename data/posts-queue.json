@@ -228,6 +228,38 @@
       "status": "pronto",
       "istruzioniUtente": null,
       "pillarId": "testimonianze"
+    },
+    {
+      "id": "b4a6b330-8c62-446f-baef-40f253d7067e",
+      "createdAt": "2026-12-24T07:05:00.143Z",
+      "formato": "sito",
+      "media": {
+        "source": "sito-web",
+        "mediaId": null,
+        "filename": "sito-DJ-a-Serravalle-Scrivia.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/4cd2455e-711b-4119-90e7-0a586d317a88.png"
+      },
+      "caption": "Serravalle Scrivia è la mia base: da qui copro matrimoni e feste tra Piemonte, Liguria e Lombardia. Tutti i dettagli sul sito.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#djmatrimonio",
+        "#weddingdj",
+        "#sposi2027",
+        "#weddingparty",
+        "#matrimonio2027",
+        "#djprofessionista",
+        "#discjockey",
+        "#djwedding",
+        "#musicapermatrimoni",
+        "#serravallescrivia",
+        "#liguria",
+        "#alessandria"
+      ],
+      "orarioProgrammato": "12:30",
+      "dataProgrammata": "2026-12-24",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "sito-web"
     }
   ]
 }

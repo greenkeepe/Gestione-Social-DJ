@@ -5,18 +5,18 @@
       "nome": "Cloudflare R2 (storage foto/video/Reel)",
       "limiteBytes": 10737418240,
       "sogliaPercentualePausa": 90,
-      "usoAttualeBytes": 1535180116,
-      "oggettiAttuali": 293,
-      "aggiornatoIl": "2026-12-23T07:05:17.090Z",
+      "usoAttualeBytes": 1541161083,
+      "oggettiAttuali": 297,
+      "aggiornatoIl": "2026-12-24T07:05:07.814Z",
       "pausatoIl": null
     },
     "anthropic": {
       "nome": "Anthropic (didascalie/hashtag con visione)",
       "limiteChiamateMese": 300,
       "sogliaPercentualePausa": 90,
-      "chiamateEffettuateMese": 30,
+      "chiamateEffettuateMese": 31,
       "meseCorrente": "2026-12",
-      "aggiornatoIl": "2026-12-23T07:05:04.230Z",
+      "aggiornatoIl": "2026-12-24T07:05:00.143Z",
       "pausatoIl": null
     }
   }
