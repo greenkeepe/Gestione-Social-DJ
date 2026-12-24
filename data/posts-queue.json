@@ -2,44 +2,6 @@
   "_istruzioni": "Coda dei post pronti da pubblicare. Il Publishing Agent consuma da qui (status: pronto -> pubblicato). Puoi anche aggiungere post manualmente con status 'pronto'.",
   "queue": [
     {
-      "id": "e4817fe1-b16c-432b-b63f-5edddaf925ba",
-      "createdAt": "2026-12-18T07:05:02.010Z",
-      "formato": "sito",
-      "media": {
-        "source": "sito-web",
-        "mediaId": null,
-        "filename": "reel-sito-DJ-a-Acqui-Terme.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/b946262f-a373-4f3c-8428-311bdb028498.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/cb16e92c-5d51-4e33-aacc-c20fe3ed6430.png",
-          "mimeType": "image/png",
-          "filename": "sito-DJ-a-Acqui-Terme.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Acqui Terme e l'Alto Monferrato, colline e vigneti: location da sogno per un matrimonio. Trovi tutti i dettagli sul sito.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#sposi2027",
-        "#matrimonio2027",
-        "#weddingdj",
-        "#weddingitaly",
-        "#matrimonioitaliano",
-        "#djprofessionista",
-        "#djwedding",
-        "#djeventi",
-        "#djperfeste",
-        "#lombardia",
-        "#liguria",
-        "#matrimonioinpiemonte"
-      ],
-      "orarioProgrammato": "21:15",
-      "dataProgrammata": "2026-12-18",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "sito-web"
-    },
-    {
       "id": "26b2f1cd-0b5b-4d98-a4d6-c98c011c5ef4",
       "createdAt": "2026-12-19T07:05:03.395Z",
       "formato": "sito",
