@@ -192,44 +192,6 @@
       "pillarId": "sito-web"
     },
     {
-      "id": "d78e0936-3ea1-47b8-8cb4-7811c0f65e83",
-      "createdAt": "2026-12-23T14:30:10.022Z",
-      "formato": "reel",
-      "media": {
-        "source": "testimonianza",
-        "mediaId": null,
-        "filename": "reel-testimonianza-Elisa-B.-05-07-2021.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/9d7c8e81-96d5-451e-b2d7-41cf5d885454.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/c996c88c-4f16-4260-98d3-601131d3293e.png",
-          "mimeType": "image/png",
-          "filename": "testimonianza-Elisa-B.-05-07-2021.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Le parole più belle sono quelle di chi c'era, grazie davvero.\n\n\"Ottimo servizio. Un grande, un vero professionista, disponibile, riesce a soddisfare tutte le richieste!\"\n— Elisa B., Festa di laurea\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#weddingday",
-        "#sposi2027",
-        "#weddingitaly",
-        "#matrimonioitaliano",
-        "#matrimonio2027",
-        "#djwedding",
-        "#djeventi",
-        "#weddingmusic",
-        "#djperfeste",
-        "#serravallescrivia",
-        "#alessandria",
-        "#piemonte"
-      ],
-      "orarioProgrammato": "12:30",
-      "dataProgrammata": "2026-12-23",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "testimonianze"
-    },
-    {
       "id": "b4a6b330-8c62-446f-baef-40f253d7067e",
       "createdAt": "2026-12-24T07:05:00.143Z",
       "formato": "sito",
