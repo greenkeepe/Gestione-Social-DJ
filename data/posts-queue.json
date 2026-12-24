@@ -236,9 +236,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-DJ-a-Serravalle-Scrivia.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/4cd2455e-711b-4119-90e7-0a586d317a88.png"
+        "filename": "reel-sito-DJ-a-Serravalle-Scrivia.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/0e2c461d-8552-4673-bef3-9fa2127cd50e.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/4cd2455e-711b-4119-90e7-0a586d317a88.png",
+          "mimeType": "image/png",
+          "filename": "sito-DJ-a-Serravalle-Scrivia.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Serravalle Scrivia è la mia base: da qui copro matrimoni e feste tra Piemonte, Liguria e Lombardia. Tutti i dettagli sul sito.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
