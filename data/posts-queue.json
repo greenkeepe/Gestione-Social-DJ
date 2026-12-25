@@ -2,44 +2,6 @@
   "_istruzioni": "Coda dei post pronti da pubblicare. Il Publishing Agent consuma da qui (status: pronto -> pubblicato). Puoi anche aggiungere post manualmente con status 'pronto'.",
   "queue": [
     {
-      "id": "26b2f1cd-0b5b-4d98-a4d6-c98c011c5ef4",
-      "createdAt": "2026-12-19T07:05:03.395Z",
-      "formato": "sito",
-      "media": {
-        "source": "sito-web",
-        "mediaId": null,
-        "filename": "reel-sito-FAQ.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/4ac92ab7-67a5-46ae-a0c3-9e88de29e695.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/40bd3d7b-3c8f-4c30-8e30-f897ad38ce9e.png",
-          "mimeType": "image/png",
-          "filename": "sito-FAQ.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Le domande che mi fate più spesso, raccolte in un'unica pagina. Dai un'occhiata se ti stai informando per il tuo evento.\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#djmatrimonio",
-        "#weddingdj",
-        "#matrimonio2027",
-        "#matrimonioitaliano",
-        "#weddingday",
-        "#djprofessionista",
-        "#musicapermatrimoni",
-        "#discjockey",
-        "#weddingmusic",
-        "#lombardia",
-        "#weddingpiemonte",
-        "#liguria"
-      ],
-      "orarioProgrammato": "21:15",
-      "dataProgrammata": "2026-12-19",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "sito-web"
-    },
-    {
       "id": "a17221ef-5301-4928-900b-af0a0e65a6c1",
       "createdAt": "2026-12-20T07:05:02.370Z",
       "formato": "sito",
