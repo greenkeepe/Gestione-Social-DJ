@@ -190,6 +190,38 @@
       "status": "pronto",
       "istruzioniUtente": null,
       "pillarId": "sito-web"
+    },
+    {
+      "id": "30fe1ea9-2ba4-4f28-bb13-ab128d91d5f1",
+      "createdAt": "2026-12-25T07:04:51.726Z",
+      "formato": "sito",
+      "media": {
+        "source": "sito-web",
+        "mediaId": null,
+        "filename": "sito-Matrimoni.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/87a84005-8945-4ce3-866b-4fb323b3edb8.png"
+      },
+      "caption": "Dalla cerimonia al fine serata, ogni momento ha la sua musica. Sul sito trovate tutto, passo dopo passo.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#sposi2027",
+        "#weddingitaly",
+        "#matrimonio2027",
+        "#matrimonioitaliano",
+        "#weddingday",
+        "#animazionematrimonio",
+        "#weddingmusic",
+        "#djprofessionista",
+        "#djperfeste",
+        "#weddingpiemonte",
+        "#serravallescrivia",
+        "#alessandria"
+      ],
+      "orarioProgrammato": "21:15",
+      "dataProgrammata": "2026-12-25",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "sito-web"
     }
   ]
 }
