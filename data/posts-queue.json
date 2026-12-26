@@ -2,44 +2,6 @@
   "_istruzioni": "Coda dei post pronti da pubblicare. Il Publishing Agent consuma da qui (status: pronto -> pubblicato). Puoi anche aggiungere post manualmente con status 'pronto'.",
   "queue": [
     {
-      "id": "a17221ef-5301-4928-900b-af0a0e65a6c1",
-      "createdAt": "2026-12-20T07:05:02.370Z",
-      "formato": "sito",
-      "media": {
-        "source": "sito-web",
-        "mediaId": null,
-        "filename": "reel-sito-Servizi.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/297051d5-5ccd-4cc0-9b7e-0dd7c83f0495.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/3ea1dfe0-cd52-4052-a216-b8e36bb50408.png",
-          "mimeType": "image/png",
-          "filename": "sito-Servizi.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "DJ set, audio, luci, fumo: tutto curato nei minimi dettagli per far girare bene la serata. Dettagli sul sito.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#matrimonioitaliano",
-        "#matrimonio2027",
-        "#weddingparty",
-        "#weddingdj",
-        "#djmatrimonio",
-        "#musicapermatrimoni",
-        "#weddingmusic",
-        "#djprofessionista",
-        "#discjockey",
-        "#piemonte",
-        "#alessandria",
-        "#serravallescrivia"
-      ],
-      "orarioProgrammato": "21:15",
-      "dataProgrammata": "2026-12-20",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "sito-web"
-    },
-    {
       "id": "6eae7086-4ac3-436b-8a35-e388a86b6d67",
       "createdAt": "2026-12-21T07:05:13.201Z",
       "formato": "sito",
