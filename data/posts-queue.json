@@ -198,9 +198,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-Eventi.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/cb65ac7b-efa8-4bee-be5e-bb7c37343ccd.png"
+        "filename": "reel-sito-Eventi.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/333df309-850d-49fe-8af1-7d5fb7da2167.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/cb65ac7b-efa8-4bee-be5e-bb7c37343ccd.png",
+          "mimeType": "image/png",
+          "filename": "sito-Eventi.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Matrimoni, compleanni, feste private: ogni evento ha la sua musica giusta. Trovi tutto sul sito, sezione Eventi.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
