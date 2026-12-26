@@ -190,6 +190,38 @@
       "status": "pronto",
       "istruzioniUtente": null,
       "pillarId": "sito-web"
+    },
+    {
+      "id": "bc53e03c-b358-4109-adc5-6f7632e7080e",
+      "createdAt": "2026-12-26T07:04:56.619Z",
+      "formato": "sito",
+      "media": {
+        "source": "sito-web",
+        "mediaId": null,
+        "filename": "sito-Eventi.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/cb65ac7b-efa8-4bee-be5e-bb7c37343ccd.png"
+      },
+      "caption": "Matrimoni, compleanni, feste private: ogni evento ha la sua musica giusta. Trovi tutto sul sito, sezione Eventi.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#djmatrimonio",
+        "#weddingdj",
+        "#matrimonioitaliano",
+        "#sposi2027",
+        "#weddingday",
+        "#musicapermatrimoni",
+        "#animazionematrimonio",
+        "#djperfeste",
+        "#weddingmusic",
+        "#serravallescrivia",
+        "#lombardia",
+        "#liguria"
+      ],
+      "orarioProgrammato": "21:15",
+      "dataProgrammata": "2026-12-26",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "sito-web"
     }
   ]
 }
