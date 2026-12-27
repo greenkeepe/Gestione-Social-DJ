@@ -6,6 +6,13 @@
       "identita": "Agente AI Reel Maker",
       "status": "nessuna-azione",
       "riepilogo": "Nessun video grezzo in coda per l'AI Reel Maker.",
+      "timestamp": "2026-12-27T01:02:29.259Z"
+    },
+    {
+      "agente": "Regista",
+      "identita": "Agente AI Reel Maker",
+      "status": "nessuna-azione",
+      "riepilogo": "Nessun video grezzo in coda per l'AI Reel Maker.",
       "timestamp": "2026-12-26T21:39:51.860Z"
     },
     {
@@ -3509,13 +3516,6 @@
       "status": "nessuna-azione",
       "riepilogo": "Nessun nuovo commento a cui rispondere da quando ho controllato l'ultima volta.",
       "timestamp": "2026-12-02T03:46:43.946Z"
-    },
-    {
-      "agente": "Cacciatore",
-      "identita": "Agente Lead & Outreach",
-      "status": "nessuna-azione",
-      "riepilogo": "Nessun nuovo commento con segnali di interesse da quando ho controllato l'ultima volta.",
-      "timestamp": "2026-12-02T03:46:38.898Z"
     }
   ]
 }
