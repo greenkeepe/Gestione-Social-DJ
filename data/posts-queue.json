@@ -2,44 +2,6 @@
   "_istruzioni": "Coda dei post pronti da pubblicare. Il Publishing Agent consuma da qui (status: pronto -> pubblicato). Puoi anche aggiungere post manualmente con status 'pronto'.",
   "queue": [
     {
-      "id": "6eae7086-4ac3-436b-8a35-e388a86b6d67",
-      "createdAt": "2026-12-21T07:05:13.201Z",
-      "formato": "sito",
-      "media": {
-        "source": "sito-web",
-        "mediaId": null,
-        "filename": "reel-sito-DJ-a-Tortona.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/81657c11-548b-460b-8253-4499958424ea.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/337d8407-8b37-4835-ad40-93e647c6b18f.png",
-          "mimeType": "image/png",
-          "filename": "sito-DJ-a-Tortona.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Tortona e i Colli Tortonesi, 25 minuti da Serravalle: musica su misura tra vigneti e agriturismi. Tutti i dettagli sul sito.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#djmatrimonio",
-        "#weddingitaly",
-        "#matrimonio2027",
-        "#matrimonioitaliano",
-        "#weddingdj",
-        "#musicapermatrimoni",
-        "#djperfeste",
-        "#djeventi",
-        "#weddingmusic",
-        "#liguria",
-        "#serravallescrivia",
-        "#alessandria"
-      ],
-      "orarioProgrammato": "18:30",
-      "dataProgrammata": "2026-12-21",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "sito-web"
-    },
-    {
       "id": "cafc5e68-abf3-44ed-a8e5-38bf5d780b06",
       "createdAt": "2026-12-22T07:04:55.431Z",
       "formato": "sito",
