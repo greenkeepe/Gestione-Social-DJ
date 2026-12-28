@@ -236,9 +236,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-DJ-a-Alessandria.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/1c3140e2-86ff-4d35-a251-4edc2ef2bdc1.png"
+        "filename": "reel-sito-DJ-a-Alessandria.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/f2eb9a6f-d9fb-4563-8cb8-943a68db1c7c.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/1c3140e2-86ff-4d35-a251-4edc2ef2bdc1.png",
+          "mimeType": "image/png",
+          "filename": "sito-DJ-a-Alessandria.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Alessandria è il mio territorio, da Serravalle ci metto 30 minuti. Trovi tutti i dettagli sul sito.\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
