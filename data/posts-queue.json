@@ -228,6 +228,38 @@
       "status": "pronto",
       "istruzioniUtente": null,
       "pillarId": "sito-web"
+    },
+    {
+      "id": "f0e43934-80b8-49b2-9eef-69329481ff88",
+      "createdAt": "2026-12-29T07:04:51.605Z",
+      "formato": "sito",
+      "media": {
+        "source": "sito-web",
+        "mediaId": null,
+        "filename": "sito-DJ-a-Novi-Ligure.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/acb47429-0ae7-4428-8bd8-c0fc96a09eb6.png"
+      },
+      "caption": "Novi Ligure è praticamente sotto casa mia, 10 minuti da Serravalle. Tutti i dettagli sul sito, link in bio.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#weddingparty",
+        "#matrimonio2027",
+        "#matrimonioitaliano",
+        "#djmatrimonio",
+        "#weddingdj",
+        "#animazionematrimonio",
+        "#djperfeste",
+        "#djeventi",
+        "#djwedding",
+        "#matrimonioinpiemonte",
+        "#serravallescrivia",
+        "#weddingpiemonte"
+      ],
+      "orarioProgrammato": "18:30",
+      "dataProgrammata": "2026-12-29",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "sito-web"
     }
   ]
 }
