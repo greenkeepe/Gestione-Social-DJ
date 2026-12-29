@@ -270,13 +270,19 @@
     {
       "id": "2edd0ee9-0a70-4693-8caa-36b52c4faedb",
       "createdAt": "2026-12-29T15:48:09.132Z",
-      "formato": "post",
+      "formato": "reel",
       "media": {
         "source": "testimonianza",
         "mediaId": null,
-        "filename": "testimonianza-Marco-B.-02-09-2024.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/83c187b0-d1b2-482f-8505-7e407f94914c.png"
+        "filename": "reel-testimonianza-Marco-B.-02-09-2024.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/b8052e7a-3675-43f9-8bee-55e3cbbd5c2f.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/83c187b0-d1b2-482f-8505-7e407f94914c.png",
+          "mimeType": "image/png",
+          "filename": "testimonianza-Marco-B.-02-09-2024.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Non lo dico io, lo dicono gli sposi.\n\n\"Abbiamo chiamato DJ Andrea per la nostra festa privata ed è stato il colpo di scena della serata! Ha creato subito l'atmosfera giusta con la sua musica, e ha fatto ballare tutti fino a tarda notte. È stato super attento ai gusti di tutti.\"\n— Marco B., Evento privato\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
