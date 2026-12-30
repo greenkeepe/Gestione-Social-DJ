@@ -236,9 +236,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-Contatti.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/06e482c6-69d2-424f-906d-4e18bde8c6aa.png"
+        "filename": "reel-sito-Contatti.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/c30708ed-1c59-4b69-aba7-a0f6c6cb23de.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/06e482c6-69d2-424f-906d-4e18bde8c6aa.png",
+          "mimeType": "image/png",
+          "filename": "sito-Contatti.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Basta raccontarmi data, location e tipo di evento: in 5 minuti ti dico se ci siamo per la tua giornata.\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
