@@ -228,6 +228,38 @@
       "status": "pronto",
       "istruzioniUtente": null,
       "pillarId": "testimonianze"
+    },
+    {
+      "id": "6705ef1d-f710-4348-83c0-35c1c1a518ae",
+      "createdAt": "2026-12-30T07:04:52.727Z",
+      "formato": "sito",
+      "media": {
+        "source": "sito-web",
+        "mediaId": null,
+        "filename": "sito-Contatti.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/06e482c6-69d2-424f-906d-4e18bde8c6aa.png"
+      },
+      "caption": "Basta raccontarmi data, location e tipo di evento: in 5 minuti ti dico se ci siamo per la tua giornata.\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#weddingday",
+        "#djmatrimonio",
+        "#weddingitaly",
+        "#weddingdj",
+        "#matrimonio2027",
+        "#musicapermatrimoni",
+        "#animazionematrimonio",
+        "#djwedding",
+        "#djeventi",
+        "#liguria",
+        "#weddingpiemonte",
+        "#piemonte"
+      ],
+      "orarioProgrammato": "12:30",
+      "dataProgrammata": "2026-12-30",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "sito-web"
     }
   ]
 }
