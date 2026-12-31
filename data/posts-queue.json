@@ -190,6 +190,70 @@
       "status": "pronto",
       "istruzioniUtente": null,
       "pillarId": "sito-web"
+    },
+    {
+      "id": "eef444fa-d607-4199-84d3-922a8620950c",
+      "createdAt": "2026-12-31T07:04:57.966Z",
+      "formato": "post",
+      "media": {
+        "source": "testimonianza",
+        "mediaId": null,
+        "filename": "testimonianza-Roberto-P.-21-09-2023.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/64beb590-bfcc-4d5a-80e7-a74932daff1a.png"
+      },
+      "caption": "Recensioni così sono il motivo per cui faccio questo lavoro.\n\n\"Ha saputo suscitare l'entusiasmo ballerino dei numerosi presenti, resuscitando alle danze anche i più restii, tra cui il sottoscritto. Grazie!\"\n— Roberto P., Festa privata\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#sposi2027",
+        "#matrimonioitaliano",
+        "#weddingdj",
+        "#djmatrimonio",
+        "#weddingday",
+        "#weddingmusic",
+        "#musicapermatrimoni",
+        "#discjockey",
+        "#djprofessionista",
+        "#lombardia",
+        "#liguria",
+        "#piemonte"
+      ],
+      "orarioProgrammato": "12:30",
+      "dataProgrammata": "2026-12-31",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "testimonianze"
+    },
+    {
+      "id": "bdf51206-fc33-460f-bb3d-58a22799a66e",
+      "createdAt": "2026-12-31T07:05:05.709Z",
+      "formato": "sito",
+      "media": {
+        "source": "sito-web",
+        "mediaId": null,
+        "filename": "sito-Gallery.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/9b99d8ed-0f99-41bc-80e7-b03ab33542f9.png"
+      },
+      "caption": "Momenti veri, non solo foto. Matrimoni, feste, fuochi d'artificio: trovi tutto nella gallery del sito.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#sposi2027",
+        "#matrimonioitaliano",
+        "#weddingitaly",
+        "#weddingday",
+        "#weddingparty",
+        "#djperfeste",
+        "#weddingmusic",
+        "#musicapermatrimoni",
+        "#djprofessionista",
+        "#serravallescrivia",
+        "#alessandria",
+        "#matrimonioinpiemonte"
+      ],
+      "orarioProgrammato": "12:30",
+      "dataProgrammata": "2026-12-31",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "sito-web"
     }
   ]
 }
