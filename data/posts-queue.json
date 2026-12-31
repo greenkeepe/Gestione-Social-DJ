@@ -2,44 +2,6 @@
   "_istruzioni": "Coda dei post pronti da pubblicare. Il Publishing Agent consuma da qui (status: pronto -> pubblicato). Puoi anche aggiungere post manualmente con status 'pronto'.",
   "queue": [
     {
-      "id": "30fe1ea9-2ba4-4f28-bb13-ab128d91d5f1",
-      "createdAt": "2026-12-25T07:04:51.726Z",
-      "formato": "sito",
-      "media": {
-        "source": "sito-web",
-        "mediaId": null,
-        "filename": "reel-sito-Matrimoni.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/176d1fe5-76ee-4e75-831b-9cbfc85ddb7f.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/87a84005-8945-4ce3-866b-4fb323b3edb8.png",
-          "mimeType": "image/png",
-          "filename": "sito-Matrimoni.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Dalla cerimonia al fine serata, ogni momento ha la sua musica. Sul sito trovate tutto, passo dopo passo.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#sposi2027",
-        "#weddingitaly",
-        "#matrimonio2027",
-        "#matrimonioitaliano",
-        "#weddingday",
-        "#animazionematrimonio",
-        "#weddingmusic",
-        "#djprofessionista",
-        "#djperfeste",
-        "#weddingpiemonte",
-        "#serravallescrivia",
-        "#alessandria"
-      ],
-      "orarioProgrammato": "21:15",
-      "dataProgrammata": "2026-12-25",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "sito-web"
-    },
-    {
       "id": "bc53e03c-b358-4109-adc5-6f7632e7080e",
       "createdAt": "2026-12-26T07:04:56.619Z",
       "formato": "sito",
