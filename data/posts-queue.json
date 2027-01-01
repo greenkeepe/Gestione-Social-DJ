@@ -236,9 +236,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-DJ-a-Tortona.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/7d476c92-0d80-417a-a42b-618489316193.png"
+        "filename": "reel-sito-DJ-a-Tortona.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/798bf11a-42ab-4a72-8019-0e30b42e5d96.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/7d476c92-0d80-417a-a42b-618489316193.png",
+          "mimeType": "image/png",
+          "filename": "sito-DJ-a-Tortona.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Tortona e Colli Tortonesi, 25 minuti da Serravalle. Tutte le info sul sito, link in bio.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
