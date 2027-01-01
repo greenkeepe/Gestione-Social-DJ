@@ -154,44 +154,6 @@
       "pillarId": "sito-web"
     },
     {
-      "id": "eef444fa-d607-4199-84d3-922a8620950c",
-      "createdAt": "2026-12-31T07:04:57.966Z",
-      "formato": "reel",
-      "media": {
-        "source": "testimonianza",
-        "mediaId": null,
-        "filename": "reel-testimonianza-Roberto-P.-21-09-2023.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/e67ee2f0-1109-47a1-a578-1e6e75d6d83f.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/64beb590-bfcc-4d5a-80e7-a74932daff1a.png",
-          "mimeType": "image/png",
-          "filename": "testimonianza-Roberto-P.-21-09-2023.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Recensioni così sono il motivo per cui faccio questo lavoro.\n\n\"Ha saputo suscitare l'entusiasmo ballerino dei numerosi presenti, resuscitando alle danze anche i più restii, tra cui il sottoscritto. Grazie!\"\n— Roberto P., Festa privata\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#sposi2027",
-        "#matrimonioitaliano",
-        "#weddingdj",
-        "#djmatrimonio",
-        "#weddingday",
-        "#weddingmusic",
-        "#musicapermatrimoni",
-        "#discjockey",
-        "#djprofessionista",
-        "#lombardia",
-        "#liguria",
-        "#piemonte"
-      ],
-      "orarioProgrammato": "12:30",
-      "dataProgrammata": "2026-12-31",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "testimonianze"
-    },
-    {
       "id": "bdf51206-fc33-460f-bb3d-58a22799a66e",
       "createdAt": "2026-12-31T07:05:05.709Z",
       "formato": "sito",
