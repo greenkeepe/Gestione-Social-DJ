@@ -228,6 +228,38 @@
       "status": "pronto",
       "istruzioniUtente": null,
       "pillarId": "sito-web"
+    },
+    {
+      "id": "7b26b011-c6b8-4036-891b-624a1d9594dd",
+      "createdAt": "2027-01-01T07:04:52.908Z",
+      "formato": "sito",
+      "media": {
+        "source": "sito-web",
+        "mediaId": null,
+        "filename": "sito-DJ-a-Tortona.png",
+        "mimeType": "image/png",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/7d476c92-0d80-417a-a42b-618489316193.png"
+      },
+      "caption": "Tortona e Colli Tortonesi, 25 minuti da Serravalle. Tutte le info sul sito, link in bio.\n\nScrivimi in DM per info e disponibilità. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
+      "hashtags": [
+        "#weddingdj",
+        "#weddingitaly",
+        "#djmatrimonio",
+        "#weddingparty",
+        "#sposi2027",
+        "#djprofessionista",
+        "#animazionematrimonio",
+        "#djeventi",
+        "#discjockey",
+        "#serravallescrivia",
+        "#lombardia",
+        "#alessandria"
+      ],
+      "orarioProgrammato": "21:15",
+      "dataProgrammata": "2027-01-01",
+      "status": "pronto",
+      "istruzioniUtente": null,
+      "pillarId": "sito-web"
     }
   ]
 }
