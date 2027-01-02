@@ -2,6 +2,11 @@
   "_istruzioni": "Proposte di 'Note' Instagram (max 60 caratteri) mandate su Telegram dall'Agente Appunti, da rivedere e incollare a mano nell'app — le Note non sono pubblicabili via API, quindi non viene mai pubblicato nulla in automatico.",
   "proposte": [
     {
+      "testo": "Cinque minuti prima dell'evento, il cuore batte più del",
+      "metodo": "LLM",
+      "timestamp": "2027-01-02T07:05:17.631Z"
+    },
+    {
       "testo": "Stasera la console è il mio posto preferito al mondo.",
       "metodo": "LLM",
       "timestamp": "2026-12-27T07:05:42.772Z"
