@@ -2,44 +2,6 @@
   "_istruzioni": "Coda dei post pronti da pubblicare. Il Publishing Agent consuma da qui (status: pronto -> pubblicato). Puoi anche aggiungere post manualmente con status 'pronto'.",
   "queue": [
     {
-      "id": "c763171e-27f3-4afe-b434-ce8ea00be938",
-      "createdAt": "2026-12-27T07:05:07.838Z",
-      "formato": "sito",
-      "media": {
-        "source": "sito-web",
-        "mediaId": null,
-        "filename": "reel-sito-Gallery.mp4",
-        "mimeType": "video/mp4",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/2bbfb337-8add-4ec4-adb9-b0ff8400c9c0.mp4",
-        "originale": {
-          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/ed1b4d07-af38-450d-84c3-84afdaac8f70.png",
-          "mimeType": "image/png",
-          "filename": "sito-Gallery.png"
-        },
-        "fotoReel": "regia-foto-2"
-      },
-      "caption": "Momenti veri, non solo foto. In gallery trovi matrimoni, feste e tutto quello che abbiamo vissuto insieme.\n\nScrivimi qui in DM, ti rispondo con tutti i dettagli. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
-      "hashtags": [
-        "#weddingitaly",
-        "#matrimonioitaliano",
-        "#matrimonio2027",
-        "#weddingday",
-        "#sposi2027",
-        "#discjockey",
-        "#weddingmusic",
-        "#djprofessionista",
-        "#djwedding",
-        "#serravallescrivia",
-        "#matrimonioinpiemonte",
-        "#liguria"
-      ],
-      "orarioProgrammato": "21:15",
-      "dataProgrammata": "2026-12-27",
-      "status": "pronto",
-      "istruzioniUtente": null,
-      "pillarId": "sito-web"
-    },
-    {
       "id": "7b134c5b-de0c-4cb8-8017-00a6bd175e1a",
       "createdAt": "2026-12-28T07:04:56.752Z",
       "formato": "sito",
