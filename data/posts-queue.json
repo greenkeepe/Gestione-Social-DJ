@@ -198,9 +198,15 @@
       "media": {
         "source": "sito-web",
         "mediaId": null,
-        "filename": "sito-DJ-a-Novi-Ligure.png",
-        "mimeType": "image/png",
-        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/0bde0ea1-cb71-4f2b-9e95-11c152bdd85b.png"
+        "filename": "reel-sito-DJ-a-Novi-Ligure.mp4",
+        "mimeType": "video/mp4",
+        "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/0832cb59-327d-4e47-8717-00a0082898ed.mp4",
+        "originale": {
+          "downloadUrl": "https://gestione-social-dj.vercel.app/api/r2-file/0bde0ea1-cb71-4f2b-9e95-11c152bdd85b.png",
+          "mimeType": "image/png",
+          "filename": "sito-DJ-a-Novi-Ligure.png"
+        },
+        "fotoReel": "regia-foto-2"
       },
       "caption": "Novi Ligure è praticamente sotto casa, 10 minuti da Serravalle. Sul sito trovi come lavoro tra colline del Gavi, tenute e ville della zona.\n\nMandami un messaggio privato se vuoi sapere di più. Trovi anche il bottone WhatsApp sul mio profilo, se preferisci. Sul sito in bio trovi foto, recensioni e tutti i dettagli.",
       "hashtags": [
